@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**54 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**68 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 124 |
-| In progress | 4 |
-| Done | 54 |
+| Planned | 109 |
+| In progress | 5 |
+| Done | 68 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -100,7 +100,7 @@
 | 51 | API versioning | إصدارات الواجهات | build | `core` | Done |
 | 52 | Middleware | المعالجات الوسيطة | build | `core` | Done |
 | 53 | Services | الخدمات | build | `core` | Done |
-| 54 | Repositories | طبقة الوصول للبيانات | build | `db` | Planned |
+| 54 | Repositories | طبقة الوصول للبيانات | build | `db` | Done |
 | 55 | Business logic layer (pattern) | طبقة قواعد العمل | config | `core` | Done |
 | 56 | Validation | التحقق من البيانات | wrap | `core` | Done |
 | 57 | Types | الأنواع | build | `core` | Done |
@@ -122,20 +122,20 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 71 | Database connection | الاتصال بقاعدة البيانات | wrap | `db` | Planned |
-| 72 | Database schema | هيكلة قاعدة البيانات | build | `db` | Planned |
-| 73 | Data dictionary | قاموس البيانات | build | `db` | Planned |
-| 74 | Migrations | الهجرات | wrap | `db` | Planned |
-| 75 | Seed data | البيانات الأولية | build | `db` | Planned |
-| 76 | Transactions | المعاملات | build | `db` | Planned |
-| 77 | Data integrity | سلامة البيانات | build | `db` | Planned |
-| 78 | Data lifecycle | دورة حياة البيانات | build | `db` | Planned |
-| 79 | Soft delete | الحذف المنطقي | build | `db` | Planned |
-| 80 | Unique IDs | المعرفات الفريدة | wrap | `db` | Planned |
-| 81 | Archiving | الأرشفة | build | `db` | Planned |
+| 71 | Database connection | الاتصال بقاعدة البيانات | wrap | `db` | Done |
+| 72 | Database schema | هيكلة قاعدة البيانات | build | `db` | Done |
+| 73 | Data dictionary | قاموس البيانات | build | `db` | Done |
+| 74 | Migrations | الهجرات | wrap | `db` | Done |
+| 75 | Seed data | البيانات الأولية | build | `db` | Done |
+| 76 | Transactions | المعاملات | build | `db` | Done |
+| 77 | Data integrity | سلامة البيانات | build | `db` | Done |
+| 78 | Data lifecycle | دورة حياة البيانات | build | `db` | Done |
+| 79 | Soft delete | الحذف المنطقي | build | `db` | Done |
+| 80 | Unique IDs | المعرفات الفريدة | wrap | `db` | Done |
+| 81 | Archiving | الأرشفة | build | `db` | Done |
 | 82 | Backup | النسخ الاحتياطي | config | `ops` | Deferred |
-| 83 | Data import | استيراد البيانات | build | `db` | Planned |
-| 84 | Data export | تصدير البيانات | build | `db` | Planned |
+| 83 | Data import | استيراد البيانات | build | `db` | Done |
+| 84 | Data export | تصدير البيانات | build | `db` | Done |
 
 ## 06. Security & permissions | الأمان والصلاحيات
 
@@ -213,7 +213,7 @@
 | 139 | KPI engine | محرك المؤشرات | build | `engines` | Planned |
 | 140 | Reporting engine | محرك التقارير | build | `engines` | Planned |
 | 141 | Alerts engine | محرك التنبيهات | build | `engines` | Planned |
-| 142 | Search engine | محرك البحث | wrap | `engines` | Planned |
+| 142 | Search engine | محرك البحث | wrap | `engines` | In progress |
 | 143 | Usage metrics | قياس الاستهلاك | build | `observability` | Planned |
 
 ## 10. Reusable engines | المحركات العامة

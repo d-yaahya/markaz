@@ -100,7 +100,7 @@
         [51, "إصدارات الواجهات", "API versioning", "build", "core", "done"],
         [52, "المعالجات الوسيطة", "Middleware", "build", "core", "done"],
         [53, "الخدمات", "Services", "build", "core", "done"],
-        [54, "طبقة الوصول للبيانات", "Repositories", "build", "db", "planned"],
+        [54, "طبقة الوصول للبيانات", "Repositories", "build", "db", "done"],
         [55, "طبقة قواعد العمل", "Business logic layer (pattern)", "config", "core", "done"],
         [56, "التحقق من البيانات", "Validation", "wrap", "core", "done"],
         [57, "الأنواع", "Types", "build", "core", "done"],
@@ -124,20 +124,20 @@
       "ar": "قاعدة البيانات",
       "en": "Database",
       "items": [
-        [71, "الاتصال بقاعدة البيانات", "Database connection", "wrap", "db", "planned"],
-        [72, "هيكلة قاعدة البيانات", "Database schema", "build", "db", "planned"],
-        [73, "قاموس البيانات", "Data dictionary", "build", "db", "planned"],
-        [74, "الهجرات", "Migrations", "wrap", "db", "planned"],
-        [75, "البيانات الأولية", "Seed data", "build", "db", "planned"],
-        [76, "المعاملات", "Transactions", "build", "db", "planned"],
-        [77, "سلامة البيانات", "Data integrity", "build", "db", "planned"],
-        [78, "دورة حياة البيانات", "Data lifecycle", "build", "db", "planned"],
-        [79, "الحذف المنطقي", "Soft delete", "build", "db", "planned"],
-        [80, "المعرفات الفريدة", "Unique IDs", "wrap", "db", "planned"],
-        [81, "الأرشفة", "Archiving", "build", "db", "planned"],
+        [71, "الاتصال بقاعدة البيانات", "Database connection", "wrap", "db", "done"],
+        [72, "هيكلة قاعدة البيانات", "Database schema", "build", "db", "done"],
+        [73, "قاموس البيانات", "Data dictionary", "build", "db", "done"],
+        [74, "الهجرات", "Migrations", "wrap", "db", "done"],
+        [75, "البيانات الأولية", "Seed data", "build", "db", "done"],
+        [76, "المعاملات", "Transactions", "build", "db", "done"],
+        [77, "سلامة البيانات", "Data integrity", "build", "db", "done"],
+        [78, "دورة حياة البيانات", "Data lifecycle", "build", "db", "done"],
+        [79, "الحذف المنطقي", "Soft delete", "build", "db", "done"],
+        [80, "المعرفات الفريدة", "Unique IDs", "wrap", "db", "done"],
+        [81, "الأرشفة", "Archiving", "build", "db", "done"],
         [82, "النسخ الاحتياطي", "Backup", "config", "ops", "deferred"],
-        [83, "استيراد البيانات", "Data import", "build", "db", "planned"],
-        [84, "تصدير البيانات", "Data export", "build", "db", "planned"]
+        [83, "استيراد البيانات", "Data import", "build", "db", "done"],
+        [84, "تصدير البيانات", "Data export", "build", "db", "done"]
       ]
     },
     {
@@ -223,7 +223,7 @@
         [139, "محرك المؤشرات", "KPI engine", "build", "engines", "planned"],
         [140, "محرك التقارير", "Reporting engine", "build", "engines", "planned"],
         [141, "محرك التنبيهات", "Alerts engine", "build", "engines", "planned"],
-        [142, "محرك البحث", "Search engine", "wrap", "engines", "planned"],
+        [142, "محرك البحث", "Search engine", "wrap", "engines", "in-progress"],
         [143, "قياس الاستهلاك", "Usage metrics", "build", "observability", "planned"]
       ]
     },
