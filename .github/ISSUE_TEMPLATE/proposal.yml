@@ -1,0 +1,22 @@
+name: Proposal
+description: Suggest a new centralization, or a change to how one works.
+labels: [proposal]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Registry item
+      description: Item number from docs/centralizations.md, or "new".
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What do apps have to do today that markaz should do once for everyone?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed approach

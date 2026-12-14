@@ -1,0 +1,37 @@
+{
+  "name": "markaz",
+  "private": true,
+  "description": "An open-source foundation for Arabic-first, multi-tenant government and enterprise apps.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "registry": "node tools/registry.ts",
+    "registry:check": "node tools/registry.ts --check",
+    "new:package": "node tools/new-package.ts",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run registry:check",
+    "changeset": "changeset"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}
