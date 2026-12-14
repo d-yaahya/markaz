@@ -22,9 +22,27 @@ export default tseslint.config(
     },
   },
   {
-    // Command-line tools print to stdout by design.
-    files: ['tools/**/*.ts'],
+    // Command-line tools and generators print to stdout by design.
+    files: ['tools/**/*.ts', 'packages/*/scripts/**/*.ts'],
     rules: { 'no-console': 'off' },
+  },
+  {
+    // Centralization (ADR-0005): raw colors live only in @markaz/tokens.
+    files: ['packages/**/*.{ts,tsx}'],
+    ignores: ['packages/tokens/**'],
+    rules: {
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector: 'Literal[value=/#[0-9a-fA-F]{3,8}\\b|\\b(?:rgb|hsl|oklch)a?\\(/]',
+          message: 'Use a color role from @markaz/tokens instead of a raw color.',
+        },
+        {
+          selector: 'TemplateElement[value.raw=/#[0-9a-fA-F]{3,8}\\b|\\b(?:rgb|hsl|oklch)a?\\(/]',
+          message: 'Use a color role from @markaz/tokens instead of a raw color.',
+        },
+      ],
+    },
   },
   {
     // Config files are required by their tools to use default exports.

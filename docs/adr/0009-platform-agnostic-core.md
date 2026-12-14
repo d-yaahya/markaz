@@ -15,7 +15,7 @@ Apps built on markaz will need native Android and iOS apps as well as web apps. 
   - _Server_ packages (`db`, server parts of `auth`, `files`, `observability`) run only on the server.
 - **Enforced.** New packages get a tsconfig with `lib: ["ES2023"]` and `types: []`, so using `window`, `document` or `node:*` fails the typecheck. Platform packages opt in to DOM or Node explicitly.
 - **Adapters.** Storage, secure storage, network status, crypto and notifications are interfaces in `core`, with web, server and native implementations.
-- **Tokens are data.** The source of truth is JSON in the W3C Design Tokens format. It is exported to CSS custom properties for the web and to typed TypeScript objects for native. Sizes are unitless numbers; each platform converts them.
+- **Tokens are data.** Tokens are authored once as typed TypeScript objects with no platform code. They are exported to CSS custom properties for the web, used directly as typed objects on native, and exported as JSON in the W3C Design Tokens format for design tools. Sizes are unitless numbers; each platform converts them.
 - **API first.** Mobile apps reach data only through the versioned API (item 51), with token-based auth that does not rely on browser cookies. The API never assumes a browser.
 - **Offline-aware.** Item 161 (offline sync) and the field engines assume intermittent connectivity from the start.
 

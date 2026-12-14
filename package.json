@@ -14,14 +14,16 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc -b",
+    "typecheck": "tsc -p tsconfig.json && npm run typecheck --workspaces --if-present",
     "test": "vitest run",
     "test:watch": "vitest",
     "registry": "node tools/registry.ts",
     "registry:check": "node tools/registry.ts --check",
     "new:package": "node tools/new-package.ts",
-    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run registry:check",
-    "changeset": "changeset"
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run generate:check",
+    "changeset": "changeset",
+    "generate": "npm run registry && npm run generate --workspaces --if-present",
+    "generate:check": "npm run registry:check && npm run generate:check --workspaces --if-present"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",

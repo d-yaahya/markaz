@@ -1,0 +1,27 @@
+{
+  "name": "@markaz/tokens",
+  "version": "0.0.0",
+  "description": "Design tokens for web and native: one source, a neutral default theme, rebrandable, contrast-checked.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./tokens.css": "./generated/tokens.css",
+    "./tokens.light.json": "./generated/tokens.light.json",
+    "./tokens.dark.json": "./generated/tokens.dark.json"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "generated",
+    "REFERENCE.md"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate.ts",
+    "generate:check": "node scripts/generate.ts --check",
+    "typecheck": "tsc -p tsconfig.json && tsc -p scripts/tsconfig.json"
+  }
+}

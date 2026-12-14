@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**10 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**24 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 169 |
+| Planned | 155 |
 | In progress | 3 |
-| Done | 10 |
+| Done | 24 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -32,21 +32,21 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | Colors | الألوان | build | `tokens` | Planned |
-| 2 | Typography | الخطوط | build | `tokens` | Planned |
-| 3 | Sizes | الأحجام | build | `tokens` | Planned |
-| 4 | Spacing | المسافات | build | `tokens` | Planned |
-| 5 | Radii | الحواف | build | `tokens` | Planned |
-| 6 | Borders | الحدود | build | `tokens` | Planned |
-| 7 | Shadows | الظلال | build | `tokens` | Planned |
+| 1 | Colors | الألوان | build | `tokens` | Done |
+| 2 | Typography | الخطوط | build | `tokens` | Done |
+| 3 | Sizes | الأحجام | build | `tokens` | Done |
+| 4 | Spacing | المسافات | build | `tokens` | Done |
+| 5 | Radii | الحواف | build | `tokens` | Done |
+| 6 | Borders | الحدود | build | `tokens` | Done |
+| 7 | Shadows | الظلال | build | `tokens` | Done |
 | 8 | Icons | الأيقونات | wrap | `ui` | Planned |
-| 9 | Z-index layers | الطبقات | build | `tokens` | Planned |
-| 10 | Motion | الحركات | build | `tokens` | Planned |
-| 11 | Opacity | الشفافية | build | `tokens` | Planned |
-| 12 | Breakpoints | الشاشات | build | `tokens` | Planned |
-| 13 | Themes (light/dark) | الثيمات | build | `tokens` | Planned |
-| 14 | Brand assets | الهوية التجارية | config | `tokens` | Planned |
-| 15 | Design system reference | نظام التصميم | build | `tokens` | Planned |
+| 9 | Z-index layers | الطبقات | build | `tokens` | Done |
+| 10 | Motion | الحركات | build | `tokens` | Done |
+| 11 | Opacity | الشفافية | build | `tokens` | Done |
+| 12 | Breakpoints | الشاشات | build | `tokens` | Done |
+| 13 | Themes (light/dark) | الثيمات | build | `tokens` | Done |
+| 14 | Brand assets | الهوية التجارية | config | `tokens` | Done |
+| 15 | Design system reference | نظام التصميم | build | `tokens` | Done |
 
 ## 02. UI components | مكونات الواجهات
 
