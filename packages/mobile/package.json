@@ -1,0 +1,21 @@
+{
+  "name": "@markaz/mobile",
+  "version": "0.0.0",
+  "description": "Platform-agnostic mobile app logic: version policy, deep links, push payloads, permissions, app lock and offline queue.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@markaz/core": "*"
+  }
+}

@@ -2,14 +2,14 @@
 
 # Centralizations | المركزيات
 
-**151 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**153 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 14 |
-| In progress | 17 |
-| Done | 151 |
-| Deferred | 7 |
+| Planned | 6 |
+| In progress | 21 |
+| Done | 153 |
+| Deferred | 9 |
 
 | Package | Items |
 | --- | ---: |
@@ -266,13 +266,13 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 180 | Mobile app shell | هيكل تطبيق الجوال | wrap | `mobile` | Planned |
-| 181 | Native UI components | مكونات الواجهة للجوال | build | `ui-native` | Planned |
+| 180 | Mobile app shell | هيكل تطبيق الجوال | wrap | `mobile` | Deferred |
+| 181 | Native UI components | مكونات الواجهة للجوال | build | `ui-native` | Deferred |
 | 182 | Platform adapters (storage, network, crypto) | محولات المنصات | build | `core` | Done |
-| 183 | Push notifications | الإشعارات الفورية | wrap | `mobile` | Planned |
-| 184 | Deep links & universal links | الروابط العميقة | build | `mobile` | Planned |
-| 185 | Device permissions (camera, location) | أذونات الجهاز | wrap | `mobile` | Planned |
-| 186 | Secure on-device storage | التخزين الآمن على الجهاز | wrap | `mobile` | Planned |
-| 187 | Biometric unlock | الدخول بالبصمة | wrap | `mobile` | Planned |
-| 188 | App versions & forced update | إصدارات التطبيق والتحديث الإجباري | build | `mobile` | Planned |
+| 183 | Push notifications | الإشعارات الفورية | wrap | `mobile` | In progress |
+| 184 | Deep links & universal links | الروابط العميقة | build | `mobile` | Done |
+| 185 | Device permissions (camera, location) | أذونات الجهاز | wrap | `mobile` | In progress |
+| 186 | Secure on-device storage | التخزين الآمن على الجهاز | wrap | `mobile` | In progress |
+| 187 | Biometric unlock | الدخول بالبصمة | wrap | `mobile` | In progress |
+| 188 | App versions & forced update | إصدارات التطبيق والتحديث الإجباري | build | `mobile` | Done |
 | 189 | App store release | النشر في المتاجر | config | `ops` | Deferred |

@@ -282,22 +282,15 @@
       "ar": "تطبيقات الجوال",
       "en": "Mobile apps (Android & iOS)",
       "items": [
-        [180, "هيكل تطبيق الجوال", "Mobile app shell", "wrap", "mobile", "planned"],
-        [181, "مكونات الواجهة للجوال", "Native UI components", "build", "ui-native", "planned"],
+        [180, "هيكل تطبيق الجوال", "Mobile app shell", "wrap", "mobile", "deferred"],
+        [181, "مكونات الواجهة للجوال", "Native UI components", "build", "ui-native", "deferred"],
         [182, "محولات المنصات", "Platform adapters (storage, network, crypto)", "build", "core", "done"],
-        [183, "الإشعارات الفورية", "Push notifications", "wrap", "mobile", "planned"],
-        [184, "الروابط العميقة", "Deep links & universal links", "build", "mobile", "planned"],
-        [185, "أذونات الجهاز", "Device permissions (camera, location)", "wrap", "mobile", "planned"],
-        [186, "التخزين الآمن على الجهاز", "Secure on-device storage", "wrap", "mobile", "planned"],
-        [187, "الدخول بالبصمة", "Biometric unlock", "wrap", "mobile", "planned"],
-        [
-          188,
-          "إصدارات التطبيق والتحديث الإجباري",
-          "App versions & forced update",
-          "build",
-          "mobile",
-          "planned"
-        ],
+        [183, "الإشعارات الفورية", "Push notifications", "wrap", "mobile", "in-progress"],
+        [184, "الروابط العميقة", "Deep links & universal links", "build", "mobile", "done"],
+        [185, "أذونات الجهاز", "Device permissions (camera, location)", "wrap", "mobile", "in-progress"],
+        [186, "التخزين الآمن على الجهاز", "Secure on-device storage", "wrap", "mobile", "in-progress"],
+        [187, "الدخول بالبصمة", "Biometric unlock", "wrap", "mobile", "in-progress"],
+        [188, "إصدارات التطبيق والتحديث الإجباري", "App versions & forced update", "build", "mobile", "done"],
         [189, "النشر في المتاجر", "App store release", "config", "ops", "deferred"]
       ]
     }
