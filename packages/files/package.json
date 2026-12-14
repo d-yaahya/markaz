@@ -1,0 +1,27 @@
+{
+  "name": "@markaz/files",
+  "version": "0.0.0",
+  "description": "Files: type sniffing and validation, safe names, object storage (S3-compatible), signed access, image processing and malware scanning.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server/index.ts"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p src/server/tsconfig.json"
+  },
+  "dependencies": {
+    "@markaz/core": "^0.0.0",
+    "@markaz/auth": "^0.0.0",
+    "aws4fetch": "^1.0.20"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

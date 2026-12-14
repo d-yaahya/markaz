@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**101 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**112 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 66 |
+| Planned | 55 |
 | In progress | 15 |
-| Done | 101 |
+| Done | 112 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -163,17 +163,17 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 102 | File upload | رفع الملفات | build | `files` | Planned |
-| 103 | Image upload | رفع الصور | build | `files` | Planned |
-| 104 | File storage | تخزين الملفات | wrap | `files` | Planned |
-| 105 | Image processing | معالجة الصور | wrap | `files` | Planned |
-| 106 | Compression | الضغط | wrap | `files` | Planned |
-| 107 | Thumbnails | الصور المصغرة | build | `files` | Planned |
-| 108 | Watermark | العلامات المائية | build | `files` | Planned |
-| 109 | File validation | التحقق من الملفات | build | `files` | Planned |
-| 110 | Malware scanning | فحص الملفات الضارة | wrap | `files` | Planned |
-| 111 | File permissions | صلاحيات الملفات | build | `files` | Planned |
-| 112 | Metadata | بيانات الملفات | build | `files` | Planned |
+| 102 | File upload | رفع الملفات | build | `files` | Done |
+| 103 | Image upload | رفع الصور | build | `files` | Done |
+| 104 | File storage | تخزين الملفات | wrap | `files` | Done |
+| 105 | Image processing | معالجة الصور | wrap | `files` | Done |
+| 106 | Compression | الضغط | wrap | `files` | Done |
+| 107 | Thumbnails | الصور المصغرة | build | `files` | Done |
+| 108 | Watermark | العلامات المائية | build | `files` | Done |
+| 109 | File validation | التحقق من الملفات | build | `files` | Done |
+| 110 | Malware scanning | فحص الملفات الضارة | wrap | `files` | Done |
+| 111 | File permissions | صلاحيات الملفات | build | `files` | Done |
+| 112 | Metadata | بيانات الملفات | build | `files` | Done |
 | 113 | CDN | توزيع المحتوى | config | `ops` | Deferred |
 | 114 | Document generation | توليد المستندات | wrap | `files` | Planned |
 
