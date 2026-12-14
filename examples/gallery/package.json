@@ -1,0 +1,20 @@
+{
+  "name": "@markaz/gallery",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Live gallery of @markaz/ui components in Arabic and English, light and dark.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@markaz/core": "*",
+    "@markaz/testing": "*",
+    "@markaz/tokens": "*",
+    "@markaz/ui": "*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

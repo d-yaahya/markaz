@@ -74,7 +74,7 @@ export default tseslint.config(
   },
   {
     // Config files are required by their tools to use default exports.
-    files: ['*.config.{js,ts}'],
+    files: ['**/*.config.{js,ts}'],
     rules: { 'no-restricted-exports': 'off' },
   },
   { files: ['**/*.js'], ...tseslint.configs.disableTypeChecked },

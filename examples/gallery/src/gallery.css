@@ -1,0 +1,12 @@
+/* Only tokens here too: the gallery follows the same rules as apps. */
+body {
+  margin: 0;
+  background: var(--mk-color-bg-canvas);
+}
+.gallery-section {
+  scroll-margin-block-start: var(--mk-space-20);
+}
+.gallery-section h2 {
+  margin: 0 0 var(--mk-space-3);
+  font-size: var(--mk-font-size-xl);
+}
