@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**120 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**151 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 46 |
-| In progress | 16 |
-| Done | 120 |
+| Planned | 14 |
+| In progress | 17 |
+| Done | 151 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -39,7 +39,7 @@
 | 5 | Radii | الحواف | build | `tokens` | Done |
 | 6 | Borders | الحدود | build | `tokens` | Done |
 | 7 | Shadows | الظلال | build | `tokens` | Done |
-| 8 | Icons | الأيقونات | wrap | `ui` | Planned |
+| 8 | Icons | الأيقونات | wrap | `ui` | Done |
 | 9 | Z-index layers | الطبقات | build | `tokens` | Done |
 | 10 | Motion | الحركات | build | `tokens` | Done |
 | 11 | Opacity | الشفافية | build | `tokens` | Done |
@@ -52,43 +52,43 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 16 | Buttons | الأزرار | build | `ui` | Planned |
-| 17 | Cards | الكروت | build | `ui` | Planned |
-| 18 | Forms | النماذج | wrap | `ui` | Planned |
-| 19 | Inputs | الحقول | build | `ui` | Planned |
-| 20 | Data tables | الجداول | wrap | `ui` | Planned |
-| 21 | Dialogs | النوافذ | build | `ui` | Planned |
-| 22 | Menus | القوائم | build | `ui` | Planned |
-| 23 | Tabs | التبويبات | build | `ui` | Planned |
-| 24 | Alerts & toasts | التنبيهات | build | `ui` | Planned |
-| 25 | Status badges | الحالات | build | `ui` | Planned |
-| 26 | Loading (skeleton, spinner) | التحميل | build | `ui` | Planned |
-| 27 | Empty states | الفراغ | build | `ui` | Planned |
-| 28 | Error views | عرض الأخطاء | build | `ui` | Planned |
-| 29 | Charts | الرسوم البيانية | wrap | `ui` | Planned |
+| 16 | Buttons | الأزرار | build | `ui` | Done |
+| 17 | Cards | الكروت | build | `ui` | Done |
+| 18 | Forms | النماذج | wrap | `ui` | Done |
+| 19 | Inputs | الحقول | build | `ui` | Done |
+| 20 | Data tables | الجداول | wrap | `ui` | Done |
+| 21 | Dialogs | النوافذ | build | `ui` | Done |
+| 22 | Menus | القوائم | build | `ui` | Done |
+| 23 | Tabs | التبويبات | build | `ui` | Done |
+| 24 | Alerts & toasts | التنبيهات | build | `ui` | Done |
+| 25 | Status badges | الحالات | build | `ui` | Done |
+| 26 | Loading (skeleton, spinner) | التحميل | build | `ui` | Done |
+| 27 | Empty states | الفراغ | build | `ui` | Done |
+| 28 | Error views | عرض الأخطاء | build | `ui` | Done |
+| 29 | Charts | الرسوم البيانية | wrap | `ui` | In progress |
 | 30 | Maps | الخرائط | wrap | `ui` | Planned |
-| 31 | Search UI | البحث | build | `ui` | Planned |
-| 32 | Filters | الفلاتر | build | `ui` | Planned |
-| 33 | Tooltips | التلميحات | wrap | `ui` | Planned |
-| 34 | Pagination | الترقيم | build | `ui` | Planned |
-| 35 | File viewer | عرض الملفات | wrap | `ui` | Planned |
-| 36 | Shared component library | المكونات المشتركة | build | `ui` | Planned |
+| 31 | Search UI | البحث | build | `ui` | Done |
+| 32 | Filters | الفلاتر | build | `ui` | Done |
+| 33 | Tooltips | التلميحات | wrap | `ui` | Done |
+| 34 | Pagination | الترقيم | build | `ui` | Done |
+| 35 | File viewer | عرض الملفات | wrap | `ui` | Done |
+| 36 | Shared component library | المكونات المشتركة | build | `ui` | Done |
 
 ## 03. Page layout | تخطيط الصفحات
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 37 | Layout | الهيكل العام | build | `ui` | Planned |
-| 38 | Header | الرأس العلوي | build | `ui` | Planned |
-| 39 | Sidebar | القائمة الجانبية | build | `ui` | Planned |
-| 40 | Footer | التذييل | build | `ui` | Planned |
-| 41 | Grid | الشبكة | build | `ui` | Planned |
-| 42 | Navigation | التنقل | build | `ui` | Planned |
-| 43 | Breadcrumb | المسار التنقلي | build | `ui` | Planned |
-| 44 | Page templates (create, edit, view) | قوالب الصفحات | build | `ui` | Planned |
+| 37 | Layout | الهيكل العام | build | `ui` | Done |
+| 38 | Header | الرأس العلوي | build | `ui` | Done |
+| 39 | Sidebar | القائمة الجانبية | build | `ui` | Done |
+| 40 | Footer | التذييل | build | `ui` | Done |
+| 41 | Grid | الشبكة | build | `ui` | Done |
+| 42 | Navigation | التنقل | build | `ui` | Done |
+| 43 | Breadcrumb | المسار التنقلي | build | `ui` | Done |
+| 44 | Page templates (create, edit, view) | قوالب الصفحات | build | `ui` | Done |
 | 45 | Routes | المسارات | build | `core` | Done |
-| 46 | Direction (RTL/LTR) | اتجاه الواجهة | build | `ui` | Planned |
-| 47 | Accessibility | إمكانية الوصول | build | `ui` | Planned |
+| 46 | Direction (RTL/LTR) | اتجاه الواجهة | build | `ui` | Done |
+| 47 | Accessibility | إمكانية الوصول | build | `ui` | Done |
 
 ## 04. Code & server communication | البرمجة والاتصال بالخادم
 
@@ -107,7 +107,7 @@
 | 58 | Schemas | المخططات | wrap | `core` | Done |
 | 59 | Constants | الثوابت | build | `core` | Done |
 | 60 | Utilities | الأدوات المشتركة | build | `core` | Done |
-| 61 | UI hooks | الوظائف المشتركة للواجهات | build | `ui` | Planned |
+| 61 | UI hooks | الوظائف المشتركة للواجهات | build | `ui` | Done |
 | 62 | Error handling | معالجة الأخطاء | build | `core` | Done |
 | 63 | API response shape | توحيد الاستجابات | build | `core` | Done |
 | 64 | State management | إدارة الحالة | wrap | `ui` | Planned |
