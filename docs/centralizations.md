@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**68 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**78 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 109 |
-| In progress | 5 |
-| Done | 68 |
+| Planned | 93 |
+| In progress | 11 |
+| Done | 78 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -141,22 +141,22 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 85 | Authentication | تسجيل الدخول | wrap | `auth` | Planned |
-| 86 | Authorization | التحقق من الصلاحية | build | `auth` | Planned |
-| 87 | Roles | الأدوار | build | `auth` | Planned |
-| 88 | Permissions | الصلاحيات | build | `auth` | Planned |
-| 89 | Policies | سياسات الوصول | build | `auth` | Planned |
-| 90 | Multi-tenancy | تعدد الجهات | build | `auth` | Planned |
-| 91 | Sessions | الجلسات | wrap | `auth` | Planned |
-| 92 | Tokens | رموز المصادقة | wrap | `auth` | Planned |
-| 93 | Encryption | التشفير | wrap | `auth` | Planned |
-| 94 | Secrets | المفاتيح السرية | config | `ops` | Planned |
-| 95 | Audit log | سجل التدقيق | build | `auth` | Planned |
-| 96 | Activity log | سجل النشاط | build | `auth` | Planned |
+| 85 | Authentication | تسجيل الدخول | wrap | `auth` | In progress |
+| 86 | Authorization | التحقق من الصلاحية | build | `auth` | Done |
+| 87 | Roles | الأدوار | build | `auth` | Done |
+| 88 | Permissions | الصلاحيات | build | `auth` | Done |
+| 89 | Policies | سياسات الوصول | build | `auth` | Done |
+| 90 | Multi-tenancy | تعدد الجهات | build | `auth` | Done |
+| 91 | Sessions | الجلسات | wrap | `auth` | Done |
+| 92 | Tokens | رموز المصادقة | wrap | `auth` | Done |
+| 93 | Encryption | التشفير | wrap | `auth` | In progress |
+| 94 | Secrets | المفاتيح السرية | config | `ops` | In progress |
+| 95 | Audit log | سجل التدقيق | build | `auth` | Done |
+| 96 | Activity log | سجل النشاط | build | `auth` | In progress |
 | 97 | Rate limiting | تحديد معدل الطلبات | build | `core` | Done |
-| 98 | Privacy | الخصوصية | config | `auth` | Planned |
+| 98 | Privacy | الخصوصية | config | `auth` | Done |
 | 99 | Security headers | ترويسات الأمان | build | `core` | Done |
-| 100 | Data masking | إخفاء البيانات الحساسة | build | `auth` | Planned |
+| 100 | Data masking | إخفاء البيانات الحساسة | build | `auth` | Done |
 | 101 | Security monitoring | المراقبة الأمنية | build | `observability` | Planned |
 
 ## 07. Files & images | الملفات والصور
@@ -195,8 +195,8 @@
 | 126 | Environment | بيئات التشغيل | build | `core` | Done |
 | 127 | Feature flags | تشغيل الميزات | build | `core` | Done |
 | 128 | System settings | إعدادات المنظومة | build | `core` | Done |
-| 129 | Organization settings | إعدادات الجهة | build | `auth` | Planned |
-| 130 | User preferences | تفضيلات المستخدم | build | `auth` | Planned |
+| 129 | Organization settings | إعدادات الجهة | build | `auth` | In progress |
+| 130 | User preferences | تفضيلات المستخدم | build | `auth` | In progress |
 
 ## 09. Analytics, performance & tracing | التحليل والأداء والتتبع
 

@@ -145,22 +145,22 @@
       "ar": "الأمان والصلاحيات",
       "en": "Security & permissions",
       "items": [
-        [85, "تسجيل الدخول", "Authentication", "wrap", "auth", "planned"],
-        [86, "التحقق من الصلاحية", "Authorization", "build", "auth", "planned"],
-        [87, "الأدوار", "Roles", "build", "auth", "planned"],
-        [88, "الصلاحيات", "Permissions", "build", "auth", "planned"],
-        [89, "سياسات الوصول", "Policies", "build", "auth", "planned"],
-        [90, "تعدد الجهات", "Multi-tenancy", "build", "auth", "planned"],
-        [91, "الجلسات", "Sessions", "wrap", "auth", "planned"],
-        [92, "رموز المصادقة", "Tokens", "wrap", "auth", "planned"],
-        [93, "التشفير", "Encryption", "wrap", "auth", "planned"],
-        [94, "المفاتيح السرية", "Secrets", "config", "ops", "planned"],
-        [95, "سجل التدقيق", "Audit log", "build", "auth", "planned"],
-        [96, "سجل النشاط", "Activity log", "build", "auth", "planned"],
+        [85, "تسجيل الدخول", "Authentication", "wrap", "auth", "in-progress"],
+        [86, "التحقق من الصلاحية", "Authorization", "build", "auth", "done"],
+        [87, "الأدوار", "Roles", "build", "auth", "done"],
+        [88, "الصلاحيات", "Permissions", "build", "auth", "done"],
+        [89, "سياسات الوصول", "Policies", "build", "auth", "done"],
+        [90, "تعدد الجهات", "Multi-tenancy", "build", "auth", "done"],
+        [91, "الجلسات", "Sessions", "wrap", "auth", "done"],
+        [92, "رموز المصادقة", "Tokens", "wrap", "auth", "done"],
+        [93, "التشفير", "Encryption", "wrap", "auth", "in-progress"],
+        [94, "المفاتيح السرية", "Secrets", "config", "ops", "in-progress"],
+        [95, "سجل التدقيق", "Audit log", "build", "auth", "done"],
+        [96, "سجل النشاط", "Activity log", "build", "auth", "in-progress"],
         [97, "تحديد معدل الطلبات", "Rate limiting", "build", "core", "done"],
-        [98, "الخصوصية", "Privacy", "config", "auth", "planned"],
+        [98, "الخصوصية", "Privacy", "config", "auth", "done"],
         [99, "ترويسات الأمان", "Security headers", "build", "core", "done"],
-        [100, "إخفاء البيانات الحساسة", "Data masking", "build", "auth", "planned"],
+        [100, "إخفاء البيانات الحساسة", "Data masking", "build", "auth", "done"],
         [101, "المراقبة الأمنية", "Security monitoring", "build", "observability", "planned"]
       ]
     },
@@ -203,8 +203,8 @@
         [126, "بيئات التشغيل", "Environment", "build", "core", "done"],
         [127, "تشغيل الميزات", "Feature flags", "build", "core", "done"],
         [128, "إعدادات المنظومة", "System settings", "build", "core", "done"],
-        [129, "إعدادات الجهة", "Organization settings", "build", "auth", "planned"],
-        [130, "تفضيلات المستخدم", "User preferences", "build", "auth", "planned"]
+        [129, "إعدادات الجهة", "Organization settings", "build", "auth", "in-progress"],
+        [130, "تفضيلات المستخدم", "User preferences", "build", "auth", "in-progress"]
       ]
     },
     {

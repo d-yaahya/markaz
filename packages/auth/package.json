@@ -1,0 +1,24 @@
+{
+  "name": "@markaz/auth",
+  "version": "0.0.0",
+  "description": "Identity and access: roles, permissions, policies, organization hierarchy, audit log, masking, one-time codes and tokens.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server/index.ts"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p src/server/tsconfig.json"
+  },
+  "dependencies": {
+    "@markaz/core": "^0.0.0",
+    "jose": "^6.3.1",
+    "@markaz/db": "^0.0.0"
+  }
+}
