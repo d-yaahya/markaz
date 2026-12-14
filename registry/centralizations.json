@@ -19,138 +19,28 @@
     "tooling",
     "ops"
   ],
-  "statuses": [
-    "planned",
-    "in-progress",
-    "done",
-    "deferred"
-  ],
+  "statuses": ["planned", "in-progress", "done", "deferred"],
   "sections": [
     {
       "id": "01",
       "ar": "الهوية ونظام التصميم",
       "en": "Identity & design system",
       "items": [
-        [
-          1,
-          "الألوان",
-          "Colors",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          2,
-          "الخطوط",
-          "Typography",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          3,
-          "الأحجام",
-          "Sizes",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          4,
-          "المسافات",
-          "Spacing",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          5,
-          "الحواف",
-          "Radii",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          6,
-          "الحدود",
-          "Borders",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          7,
-          "الظلال",
-          "Shadows",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          8,
-          "الأيقونات",
-          "Icons",
-          "wrap",
-          "ui",
-          "done"
-        ],
-        [
-          9,
-          "الطبقات",
-          "Z-index layers",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          10,
-          "الحركات",
-          "Motion",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          11,
-          "الشفافية",
-          "Opacity",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          12,
-          "الشاشات",
-          "Breakpoints",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          13,
-          "الثيمات",
-          "Themes (light/dark)",
-          "build",
-          "tokens",
-          "done"
-        ],
-        [
-          14,
-          "الهوية التجارية",
-          "Brand assets",
-          "config",
-          "tokens",
-          "done"
-        ],
-        [
-          15,
-          "نظام التصميم",
-          "Design system reference",
-          "build",
-          "tokens",
-          "done"
-        ]
+        [1, "الألوان", "Colors", "build", "tokens", "done"],
+        [2, "الخطوط", "Typography", "build", "tokens", "done"],
+        [3, "الأحجام", "Sizes", "build", "tokens", "done"],
+        [4, "المسافات", "Spacing", "build", "tokens", "done"],
+        [5, "الحواف", "Radii", "build", "tokens", "done"],
+        [6, "الحدود", "Borders", "build", "tokens", "done"],
+        [7, "الظلال", "Shadows", "build", "tokens", "done"],
+        [8, "الأيقونات", "Icons", "wrap", "ui", "done"],
+        [9, "الطبقات", "Z-index layers", "build", "tokens", "done"],
+        [10, "الحركات", "Motion", "build", "tokens", "done"],
+        [11, "الشفافية", "Opacity", "build", "tokens", "done"],
+        [12, "الشاشات", "Breakpoints", "build", "tokens", "done"],
+        [13, "الثيمات", "Themes (light/dark)", "build", "tokens", "done"],
+        [14, "الهوية التجارية", "Brand assets", "config", "tokens", "done"],
+        [15, "نظام التصميم", "Design system reference", "build", "tokens", "done"]
       ]
     },
     {
@@ -158,174 +48,27 @@
       "ar": "مكونات الواجهات",
       "en": "UI components",
       "items": [
-        [
-          16,
-          "الأزرار",
-          "Buttons",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          17,
-          "الكروت",
-          "Cards",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          18,
-          "النماذج",
-          "Forms",
-          "wrap",
-          "ui",
-          "done"
-        ],
-        [
-          19,
-          "الحقول",
-          "Inputs",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          20,
-          "الجداول",
-          "Data tables",
-          "wrap",
-          "ui",
-          "done"
-        ],
-        [
-          21,
-          "النوافذ",
-          "Dialogs",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          22,
-          "القوائم",
-          "Menus",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          23,
-          "التبويبات",
-          "Tabs",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          24,
-          "التنبيهات",
-          "Alerts & toasts",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          25,
-          "الحالات",
-          "Status badges",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          26,
-          "التحميل",
-          "Loading (skeleton, spinner)",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          27,
-          "الفراغ",
-          "Empty states",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          28,
-          "عرض الأخطاء",
-          "Error views",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          29,
-          "الرسوم البيانية",
-          "Charts",
-          "wrap",
-          "ui",
-          "in-progress"
-        ],
-        [
-          30,
-          "الخرائط",
-          "Maps",
-          "wrap",
-          "ui",
-          "planned"
-        ],
-        [
-          31,
-          "البحث",
-          "Search UI",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          32,
-          "الفلاتر",
-          "Filters",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          33,
-          "التلميحات",
-          "Tooltips",
-          "wrap",
-          "ui",
-          "done"
-        ],
-        [
-          34,
-          "الترقيم",
-          "Pagination",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          35,
-          "عرض الملفات",
-          "File viewer",
-          "wrap",
-          "ui",
-          "done"
-        ],
-        [
-          36,
-          "المكونات المشتركة",
-          "Shared component library",
-          "build",
-          "ui",
-          "done"
-        ]
+        [16, "الأزرار", "Buttons", "build", "ui", "done"],
+        [17, "الكروت", "Cards", "build", "ui", "done"],
+        [18, "النماذج", "Forms", "wrap", "ui", "done"],
+        [19, "الحقول", "Inputs", "build", "ui", "done"],
+        [20, "الجداول", "Data tables", "wrap", "ui", "done"],
+        [21, "النوافذ", "Dialogs", "build", "ui", "done"],
+        [22, "القوائم", "Menus", "build", "ui", "done"],
+        [23, "التبويبات", "Tabs", "build", "ui", "done"],
+        [24, "التنبيهات", "Alerts & toasts", "build", "ui", "done"],
+        [25, "الحالات", "Status badges", "build", "ui", "done"],
+        [26, "التحميل", "Loading (skeleton, spinner)", "build", "ui", "done"],
+        [27, "الفراغ", "Empty states", "build", "ui", "done"],
+        [28, "عرض الأخطاء", "Error views", "build", "ui", "done"],
+        [29, "الرسوم البيانية", "Charts", "wrap", "ui", "in-progress"],
+        [30, "الخرائط", "Maps", "wrap", "ui", "planned"],
+        [31, "البحث", "Search UI", "build", "ui", "done"],
+        [32, "الفلاتر", "Filters", "build", "ui", "done"],
+        [33, "التلميحات", "Tooltips", "wrap", "ui", "done"],
+        [34, "الترقيم", "Pagination", "build", "ui", "done"],
+        [35, "عرض الملفات", "File viewer", "wrap", "ui", "done"],
+        [36, "المكونات المشتركة", "Shared component library", "build", "ui", "done"]
       ]
     },
     {
@@ -333,94 +76,17 @@
       "ar": "تخطيط الصفحات",
       "en": "Page layout",
       "items": [
-        [
-          37,
-          "الهيكل العام",
-          "Layout",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          38,
-          "الرأس العلوي",
-          "Header",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          39,
-          "القائمة الجانبية",
-          "Sidebar",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          40,
-          "التذييل",
-          "Footer",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          41,
-          "الشبكة",
-          "Grid",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          42,
-          "التنقل",
-          "Navigation",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          43,
-          "المسار التنقلي",
-          "Breadcrumb",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          44,
-          "قوالب الصفحات",
-          "Page templates (create, edit, view)",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          45,
-          "المسارات",
-          "Routes",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          46,
-          "اتجاه الواجهة",
-          "Direction (RTL/LTR)",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          47,
-          "إمكانية الوصول",
-          "Accessibility",
-          "build",
-          "ui",
-          "done"
-        ]
+        [37, "الهيكل العام", "Layout", "build", "ui", "done"],
+        [38, "الرأس العلوي", "Header", "build", "ui", "done"],
+        [39, "القائمة الجانبية", "Sidebar", "build", "ui", "done"],
+        [40, "التذييل", "Footer", "build", "ui", "done"],
+        [41, "الشبكة", "Grid", "build", "ui", "done"],
+        [42, "التنقل", "Navigation", "build", "ui", "done"],
+        [43, "المسار التنقلي", "Breadcrumb", "build", "ui", "done"],
+        [44, "قوالب الصفحات", "Page templates (create, edit, view)", "build", "ui", "done"],
+        [45, "المسارات", "Routes", "build", "core", "done"],
+        [46, "اتجاه الواجهة", "Direction (RTL/LTR)", "build", "ui", "done"],
+        [47, "إمكانية الوصول", "Accessibility", "build", "ui", "done"]
       ]
     },
     {
@@ -428,190 +94,29 @@
       "ar": "البرمجة والاتصال بالخادم",
       "en": "Code & server communication",
       "items": [
-        [
-          48,
-          "عميل الواجهات",
-          "API client",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          49,
-          "خادم الواجهات",
-          "API server",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          50,
-          "نقاط الاتصال",
-          "API endpoints",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          51,
-          "إصدارات الواجهات",
-          "API versioning",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          52,
-          "المعالجات الوسيطة",
-          "Middleware",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          53,
-          "الخدمات",
-          "Services",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          54,
-          "طبقة الوصول للبيانات",
-          "Repositories",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          55,
-          "طبقة قواعد العمل",
-          "Business logic layer (pattern)",
-          "config",
-          "core",
-          "done"
-        ],
-        [
-          56,
-          "التحقق من البيانات",
-          "Validation",
-          "wrap",
-          "core",
-          "done"
-        ],
-        [
-          57,
-          "الأنواع",
-          "Types",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          58,
-          "المخططات",
-          "Schemas",
-          "wrap",
-          "core",
-          "done"
-        ],
-        [
-          59,
-          "الثوابت",
-          "Constants",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          60,
-          "الأدوات المشتركة",
-          "Utilities",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          61,
-          "الوظائف المشتركة للواجهات",
-          "UI hooks",
-          "build",
-          "ui",
-          "done"
-        ],
-        [
-          62,
-          "معالجة الأخطاء",
-          "Error handling",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          63,
-          "توحيد الاستجابات",
-          "API response shape",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          64,
-          "إدارة الحالة",
-          "State management",
-          "wrap",
-          "ui",
-          "planned"
-        ],
-        [
-          65,
-          "التخزين المؤقت",
-          "Cache",
-          "wrap",
-          "core",
-          "done"
-        ],
-        [
-          66,
-          "إعادة المحاولة",
-          "Retry",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          67,
-          "أحداث التكامل",
-          "Webhooks",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          68,
-          "المهام الخلفية",
-          "Background jobs",
-          "wrap",
-          "engines",
-          "done"
-        ],
-        [
-          69,
-          "الطوابير",
-          "Queues",
-          "wrap",
-          "engines",
-          "done"
-        ],
-        [
-          70,
-          "التحديثات اللحظية",
-          "Real-time",
-          "wrap",
-          "engines",
-          "planned"
-        ]
+        [48, "عميل الواجهات", "API client", "build", "core", "done"],
+        [49, "خادم الواجهات", "API server", "build", "core", "done"],
+        [50, "نقاط الاتصال", "API endpoints", "build", "core", "done"],
+        [51, "إصدارات الواجهات", "API versioning", "build", "core", "done"],
+        [52, "المعالجات الوسيطة", "Middleware", "build", "core", "done"],
+        [53, "الخدمات", "Services", "build", "core", "done"],
+        [54, "طبقة الوصول للبيانات", "Repositories", "build", "db", "done"],
+        [55, "طبقة قواعد العمل", "Business logic layer (pattern)", "config", "core", "done"],
+        [56, "التحقق من البيانات", "Validation", "wrap", "core", "done"],
+        [57, "الأنواع", "Types", "build", "core", "done"],
+        [58, "المخططات", "Schemas", "wrap", "core", "done"],
+        [59, "الثوابت", "Constants", "build", "core", "done"],
+        [60, "الأدوات المشتركة", "Utilities", "build", "core", "done"],
+        [61, "الوظائف المشتركة للواجهات", "UI hooks", "build", "ui", "done"],
+        [62, "معالجة الأخطاء", "Error handling", "build", "core", "done"],
+        [63, "توحيد الاستجابات", "API response shape", "build", "core", "done"],
+        [64, "إدارة الحالة", "State management", "wrap", "ui", "planned"],
+        [65, "التخزين المؤقت", "Cache", "wrap", "core", "done"],
+        [66, "إعادة المحاولة", "Retry", "build", "core", "done"],
+        [67, "أحداث التكامل", "Webhooks", "build", "engines", "done"],
+        [68, "المهام الخلفية", "Background jobs", "wrap", "engines", "done"],
+        [69, "الطوابير", "Queues", "wrap", "engines", "done"],
+        [70, "التحديثات اللحظية", "Real-time", "wrap", "engines", "planned"]
       ]
     },
     {
@@ -619,118 +124,20 @@
       "ar": "قاعدة البيانات",
       "en": "Database",
       "items": [
-        [
-          71,
-          "الاتصال بقاعدة البيانات",
-          "Database connection",
-          "wrap",
-          "db",
-          "done"
-        ],
-        [
-          72,
-          "هيكلة قاعدة البيانات",
-          "Database schema",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          73,
-          "قاموس البيانات",
-          "Data dictionary",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          74,
-          "الهجرات",
-          "Migrations",
-          "wrap",
-          "db",
-          "done"
-        ],
-        [
-          75,
-          "البيانات الأولية",
-          "Seed data",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          76,
-          "المعاملات",
-          "Transactions",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          77,
-          "سلامة البيانات",
-          "Data integrity",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          78,
-          "دورة حياة البيانات",
-          "Data lifecycle",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          79,
-          "الحذف المنطقي",
-          "Soft delete",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          80,
-          "المعرفات الفريدة",
-          "Unique IDs",
-          "wrap",
-          "db",
-          "done"
-        ],
-        [
-          81,
-          "الأرشفة",
-          "Archiving",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          82,
-          "النسخ الاحتياطي",
-          "Backup",
-          "config",
-          "ops",
-          "deferred"
-        ],
-        [
-          83,
-          "استيراد البيانات",
-          "Data import",
-          "build",
-          "db",
-          "done"
-        ],
-        [
-          84,
-          "تصدير البيانات",
-          "Data export",
-          "build",
-          "db",
-          "done"
-        ]
+        [71, "الاتصال بقاعدة البيانات", "Database connection", "wrap", "db", "done"],
+        [72, "هيكلة قاعدة البيانات", "Database schema", "build", "db", "done"],
+        [73, "قاموس البيانات", "Data dictionary", "build", "db", "done"],
+        [74, "الهجرات", "Migrations", "wrap", "db", "done"],
+        [75, "البيانات الأولية", "Seed data", "build", "db", "done"],
+        [76, "المعاملات", "Transactions", "build", "db", "done"],
+        [77, "سلامة البيانات", "Data integrity", "build", "db", "done"],
+        [78, "دورة حياة البيانات", "Data lifecycle", "build", "db", "done"],
+        [79, "الحذف المنطقي", "Soft delete", "build", "db", "done"],
+        [80, "المعرفات الفريدة", "Unique IDs", "wrap", "db", "done"],
+        [81, "الأرشفة", "Archiving", "build", "db", "done"],
+        [82, "النسخ الاحتياطي", "Backup", "config", "ops", "deferred"],
+        [83, "استيراد البيانات", "Data import", "build", "db", "done"],
+        [84, "تصدير البيانات", "Data export", "build", "db", "done"]
       ]
     },
     {
@@ -738,142 +145,23 @@
       "ar": "الأمان والصلاحيات",
       "en": "Security & permissions",
       "items": [
-        [
-          85,
-          "تسجيل الدخول",
-          "Authentication",
-          "wrap",
-          "auth",
-          "in-progress"
-        ],
-        [
-          86,
-          "التحقق من الصلاحية",
-          "Authorization",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          87,
-          "الأدوار",
-          "Roles",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          88,
-          "الصلاحيات",
-          "Permissions",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          89,
-          "سياسات الوصول",
-          "Policies",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          90,
-          "تعدد الجهات",
-          "Multi-tenancy",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          91,
-          "الجلسات",
-          "Sessions",
-          "wrap",
-          "auth",
-          "done"
-        ],
-        [
-          92,
-          "رموز المصادقة",
-          "Tokens",
-          "wrap",
-          "auth",
-          "done"
-        ],
-        [
-          93,
-          "التشفير",
-          "Encryption",
-          "wrap",
-          "auth",
-          "in-progress"
-        ],
-        [
-          94,
-          "المفاتيح السرية",
-          "Secrets",
-          "config",
-          "ops",
-          "in-progress"
-        ],
-        [
-          95,
-          "سجل التدقيق",
-          "Audit log",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          96,
-          "سجل النشاط",
-          "Activity log",
-          "build",
-          "auth",
-          "in-progress"
-        ],
-        [
-          97,
-          "تحديد معدل الطلبات",
-          "Rate limiting",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          98,
-          "الخصوصية",
-          "Privacy",
-          "config",
-          "auth",
-          "done"
-        ],
-        [
-          99,
-          "ترويسات الأمان",
-          "Security headers",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          100,
-          "إخفاء البيانات الحساسة",
-          "Data masking",
-          "build",
-          "auth",
-          "done"
-        ],
-        [
-          101,
-          "المراقبة الأمنية",
-          "Security monitoring",
-          "build",
-          "observability",
-          "done"
-        ]
+        [85, "تسجيل الدخول", "Authentication", "wrap", "auth", "in-progress"],
+        [86, "التحقق من الصلاحية", "Authorization", "build", "auth", "done"],
+        [87, "الأدوار", "Roles", "build", "auth", "done"],
+        [88, "الصلاحيات", "Permissions", "build", "auth", "done"],
+        [89, "سياسات الوصول", "Policies", "build", "auth", "done"],
+        [90, "تعدد الجهات", "Multi-tenancy", "build", "auth", "done"],
+        [91, "الجلسات", "Sessions", "wrap", "auth", "done"],
+        [92, "رموز المصادقة", "Tokens", "wrap", "auth", "done"],
+        [93, "التشفير", "Encryption", "wrap", "auth", "in-progress"],
+        [94, "المفاتيح السرية", "Secrets", "config", "ops", "in-progress"],
+        [95, "سجل التدقيق", "Audit log", "build", "auth", "done"],
+        [96, "سجل النشاط", "Activity log", "build", "auth", "in-progress"],
+        [97, "تحديد معدل الطلبات", "Rate limiting", "build", "core", "done"],
+        [98, "الخصوصية", "Privacy", "config", "auth", "done"],
+        [99, "ترويسات الأمان", "Security headers", "build", "core", "done"],
+        [100, "إخفاء البيانات الحساسة", "Data masking", "build", "auth", "done"],
+        [101, "المراقبة الأمنية", "Security monitoring", "build", "observability", "done"]
       ]
     },
     {
@@ -881,110 +169,19 @@
       "ar": "الملفات والصور",
       "en": "Files & images",
       "items": [
-        [
-          102,
-          "رفع الملفات",
-          "File upload",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          103,
-          "رفع الصور",
-          "Image upload",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          104,
-          "تخزين الملفات",
-          "File storage",
-          "wrap",
-          "files",
-          "done"
-        ],
-        [
-          105,
-          "معالجة الصور",
-          "Image processing",
-          "wrap",
-          "files",
-          "done"
-        ],
-        [
-          106,
-          "الضغط",
-          "Compression",
-          "wrap",
-          "files",
-          "done"
-        ],
-        [
-          107,
-          "الصور المصغرة",
-          "Thumbnails",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          108,
-          "العلامات المائية",
-          "Watermark",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          109,
-          "التحقق من الملفات",
-          "File validation",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          110,
-          "فحص الملفات الضارة",
-          "Malware scanning",
-          "wrap",
-          "files",
-          "done"
-        ],
-        [
-          111,
-          "صلاحيات الملفات",
-          "File permissions",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          112,
-          "بيانات الملفات",
-          "Metadata",
-          "build",
-          "files",
-          "done"
-        ],
-        [
-          113,
-          "توزيع المحتوى",
-          "CDN",
-          "config",
-          "ops",
-          "deferred"
-        ],
-        [
-          114,
-          "توليد المستندات",
-          "Document generation",
-          "wrap",
-          "files",
-          "planned"
-        ]
+        [102, "رفع الملفات", "File upload", "build", "files", "done"],
+        [103, "رفع الصور", "Image upload", "build", "files", "done"],
+        [104, "تخزين الملفات", "File storage", "wrap", "files", "done"],
+        [105, "معالجة الصور", "Image processing", "wrap", "files", "done"],
+        [106, "الضغط", "Compression", "wrap", "files", "done"],
+        [107, "الصور المصغرة", "Thumbnails", "build", "files", "done"],
+        [108, "العلامات المائية", "Watermark", "build", "files", "done"],
+        [109, "التحقق من الملفات", "File validation", "build", "files", "done"],
+        [110, "فحص الملفات الضارة", "Malware scanning", "wrap", "files", "done"],
+        [111, "صلاحيات الملفات", "File permissions", "build", "files", "done"],
+        [112, "بيانات الملفات", "Metadata", "build", "files", "done"],
+        [113, "توزيع المحتوى", "CDN", "config", "ops", "deferred"],
+        [114, "توليد المستندات", "Document generation", "wrap", "files", "planned"]
       ]
     },
     {
@@ -992,134 +189,22 @@
       "ar": "النصوص والإعدادات",
       "en": "Text & settings",
       "items": [
-        [
-          115,
-          "إدارة اللغات",
-          "Localization",
-          "wrap",
-          "core",
-          "done"
-        ],
-        [
-          116,
-          "النصوص المتكررة",
-          "UI text",
-          "build",
-          "core",
-          "in-progress"
-        ],
-        [
-          117,
-          "رسائل الأخطاء",
-          "Error messages",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          118,
-          "قوالب الإشعارات",
-          "Notification templates",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          119,
-          "قوالب البريد",
-          "Email templates",
-          "build",
-          "engines",
-          "in-progress"
-        ],
-        [
-          120,
-          "قوالب الرسائل النصية",
-          "SMS templates",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          121,
-          "التاريخ والوقت",
-          "Date & time (Hijri/Gregorian)",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          122,
-          "العملات",
-          "Currency",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          123,
-          "الأرقام",
-          "Numbers",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          124,
-          "وحدات القياس",
-          "Units",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          125,
-          "إعدادات التطبيق",
-          "App config",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          126,
-          "بيئات التشغيل",
-          "Environment",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          127,
-          "تشغيل الميزات",
-          "Feature flags",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          128,
-          "إعدادات المنظومة",
-          "System settings",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          129,
-          "إعدادات الجهة",
-          "Organization settings",
-          "build",
-          "auth",
-          "in-progress"
-        ],
-        [
-          130,
-          "تفضيلات المستخدم",
-          "User preferences",
-          "build",
-          "auth",
-          "in-progress"
-        ]
+        [115, "إدارة اللغات", "Localization", "wrap", "core", "done"],
+        [116, "النصوص المتكررة", "UI text", "build", "core", "in-progress"],
+        [117, "رسائل الأخطاء", "Error messages", "build", "core", "done"],
+        [118, "قوالب الإشعارات", "Notification templates", "build", "engines", "done"],
+        [119, "قوالب البريد", "Email templates", "build", "engines", "in-progress"],
+        [120, "قوالب الرسائل النصية", "SMS templates", "build", "engines", "done"],
+        [121, "التاريخ والوقت", "Date & time (Hijri/Gregorian)", "build", "core", "done"],
+        [122, "العملات", "Currency", "build", "core", "done"],
+        [123, "الأرقام", "Numbers", "build", "core", "done"],
+        [124, "وحدات القياس", "Units", "build", "core", "done"],
+        [125, "إعدادات التطبيق", "App config", "build", "core", "done"],
+        [126, "بيئات التشغيل", "Environment", "build", "core", "done"],
+        [127, "تشغيل الميزات", "Feature flags", "build", "core", "done"],
+        [128, "إعدادات المنظومة", "System settings", "build", "core", "done"],
+        [129, "إعدادات الجهة", "Organization settings", "build", "auth", "in-progress"],
+        [130, "تفضيلات المستخدم", "User preferences", "build", "auth", "in-progress"]
       ]
     },
     {
@@ -1127,110 +212,19 @@
       "ar": "التحليل والأداء والتتبع",
       "en": "Analytics, performance & tracing",
       "items": [
-        [
-          131,
-          "تحليل الاستخدام",
-          "Analytics",
-          "wrap",
-          "observability",
-          "done"
-        ],
-        [
-          132,
-          "تتبع الأحداث",
-          "Event tracking",
-          "build",
-          "observability",
-          "done"
-        ],
-        [
-          133,
-          "الأداء",
-          "Performance",
-          "build",
-          "observability",
-          "in-progress"
-        ],
-        [
-          134,
-          "مراقبة النظام",
-          "Monitoring",
-          "config",
-          "ops",
-          "deferred"
-        ],
-        [
-          135,
-          "السجلات البرمجية",
-          "Logging",
-          "wrap",
-          "observability",
-          "done"
-        ],
-        [
-          136,
-          "تتبع الأعطال",
-          "Error tracking",
-          "wrap",
-          "observability",
-          "done"
-        ],
-        [
-          137,
-          "فحص سلامة الخدمات",
-          "Health checks",
-          "build",
-          "observability",
-          "done"
-        ],
-        [
-          138,
-          "تتبع الطلبات",
-          "Distributed tracing",
-          "wrap",
-          "observability",
-          "done"
-        ],
-        [
-          139,
-          "محرك المؤشرات",
-          "KPI engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          140,
-          "محرك التقارير",
-          "Reporting engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          141,
-          "محرك التنبيهات",
-          "Alerts engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          142,
-          "محرك البحث",
-          "Search engine",
-          "wrap",
-          "engines",
-          "in-progress"
-        ],
-        [
-          143,
-          "قياس الاستهلاك",
-          "Usage metrics",
-          "build",
-          "observability",
-          "done"
-        ]
+        [131, "تحليل الاستخدام", "Analytics", "wrap", "observability", "done"],
+        [132, "تتبع الأحداث", "Event tracking", "build", "observability", "done"],
+        [133, "الأداء", "Performance", "build", "observability", "in-progress"],
+        [134, "مراقبة النظام", "Monitoring", "config", "ops", "deferred"],
+        [135, "السجلات البرمجية", "Logging", "wrap", "observability", "done"],
+        [136, "تتبع الأعطال", "Error tracking", "wrap", "observability", "done"],
+        [137, "فحص سلامة الخدمات", "Health checks", "build", "observability", "done"],
+        [138, "تتبع الطلبات", "Distributed tracing", "wrap", "observability", "done"],
+        [139, "محرك المؤشرات", "KPI engine", "build", "engines", "done"],
+        [140, "محرك التقارير", "Reporting engine", "build", "engines", "done"],
+        [141, "محرك التنبيهات", "Alerts engine", "build", "engines", "done"],
+        [142, "محرك البحث", "Search engine", "wrap", "engines", "in-progress"],
+        [143, "قياس الاستهلاك", "Usage metrics", "build", "observability", "done"]
       ]
     },
     {
@@ -1238,150 +232,24 @@
       "ar": "المحركات العامة",
       "en": "Reusable engines",
       "items": [
-        [
-          144,
-          "محرك سير العمل",
-          "Workflow engine",
-          "build",
-          "engines",
-          "in-progress"
-        ],
-        [
-          145,
-          "محرك الاعتمادات",
-          "Approval engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          146,
-          "محرك الحالات",
-          "Status (state machine) engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          147,
-          "محرك القواعد والتقييم",
-          "Rules & scoring engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          148,
-          "محرك التذاكر والطلبات",
-          "Ticketing & requests engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          149,
-          "النماذج الميدانية وقوائم التحقق",
-          "Field forms & checklists",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          150,
-          "التوثيق الموثّق بالموقع والوقت",
-          "Verified evidence capture",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          151,
-          "الجداول الزمنية",
-          "Timeline engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          152,
-          "رموز QR",
-          "QR engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          153,
-          "الإحداثيات والمواقع",
-          "Geolocation",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          154,
-          "البيانات الجغرافية",
-          "GIS",
-          "wrap",
-          "engines",
-          "in-progress"
-        ],
-        [
-          155,
-          "محرك الإشعارات",
-          "Notification engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          156,
-          "محرك التصعيد",
-          "Escalation engine",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          157,
-          "محرك التكامل",
-          "Integration engine",
-          "build",
-          "engines",
-          "in-progress"
-        ],
-        [
-          158,
-          "بوابة الذكاء الاصطناعي",
-          "AI gateway",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          159,
-          "تعليمات الذكاء الاصطناعي",
-          "AI prompts",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          160,
-          "تقييم الذكاء الاصطناعي",
-          "AI evaluation",
-          "build",
-          "engines",
-          "done"
-        ],
-        [
-          161,
-          "المزامنة دون إنترنت",
-          "Offline sync",
-          "wrap",
-          "engines",
-          "done"
-        ]
+        [144, "محرك سير العمل", "Workflow engine", "build", "engines", "in-progress"],
+        [145, "محرك الاعتمادات", "Approval engine", "build", "engines", "done"],
+        [146, "محرك الحالات", "Status (state machine) engine", "build", "engines", "done"],
+        [147, "محرك القواعد والتقييم", "Rules & scoring engine", "build", "engines", "done"],
+        [148, "محرك التذاكر والطلبات", "Ticketing & requests engine", "build", "engines", "done"],
+        [149, "النماذج الميدانية وقوائم التحقق", "Field forms & checklists", "build", "engines", "done"],
+        [150, "التوثيق الموثّق بالموقع والوقت", "Verified evidence capture", "build", "engines", "done"],
+        [151, "الجداول الزمنية", "Timeline engine", "build", "engines", "done"],
+        [152, "رموز QR", "QR engine", "build", "engines", "done"],
+        [153, "الإحداثيات والمواقع", "Geolocation", "build", "engines", "done"],
+        [154, "البيانات الجغرافية", "GIS", "wrap", "engines", "in-progress"],
+        [155, "محرك الإشعارات", "Notification engine", "build", "engines", "done"],
+        [156, "محرك التصعيد", "Escalation engine", "build", "engines", "done"],
+        [157, "محرك التكامل", "Integration engine", "build", "engines", "in-progress"],
+        [158, "بوابة الذكاء الاصطناعي", "AI gateway", "build", "engines", "done"],
+        [159, "تعليمات الذكاء الاصطناعي", "AI prompts", "build", "engines", "done"],
+        [160, "تقييم الذكاء الاصطناعي", "AI evaluation", "build", "engines", "done"],
+        [161, "المزامنة دون إنترنت", "Offline sync", "wrap", "engines", "done"]
       ]
     },
     {
@@ -1389,150 +257,24 @@
       "ar": "التطوير والاختبار والنشر",
       "en": "Development, testing & delivery",
       "items": [
-        [
-          162,
-          "إعداد المشروع",
-          "Project setup",
-          "build",
-          "tooling",
-          "done"
-        ],
-        [
-          163,
-          "معايير الكتابة",
-          "Code standards",
-          "config",
-          "tooling",
-          "done"
-        ],
-        [
-          164,
-          "قواعد التسمية",
-          "Naming convention",
-          "config",
-          "tooling",
-          "done"
-        ],
-        [
-          165,
-          "إدارة المكتبات",
-          "Dependencies",
-          "config",
-          "tooling",
-          "done"
-        ],
-        [
-          166,
-          "الاختبارات",
-          "Testing",
-          "wrap",
-          "tooling",
-          "done"
-        ],
-        [
-          167,
-          "بيانات الاختبارات",
-          "Test fixtures",
-          "build",
-          "tooling",
-          "planned"
-        ],
-        [
-          168,
-          "البيانات الوهمية",
-          "Mock data",
-          "build",
-          "tooling",
-          "planned"
-        ],
-        [
-          169,
-          "التوثيق",
-          "Documentation",
-          "config",
-          "tooling",
-          "in-progress"
-        ],
-        [
-          170,
-          "قواعد وكلاء البرمجة",
-          "AI coding rules",
-          "config",
-          "tooling",
-          "done"
-        ],
-        [
-          171,
-          "الاختبار والنشر الآلي",
-          "CI/CD",
-          "config",
-          "tooling",
-          "in-progress"
-        ],
-        [
-          172,
-          "النشر",
-          "Deployment",
-          "config",
-          "ops",
-          "deferred"
-        ],
-        [
-          173,
-          "إدارة الإصدارات",
-          "Version control",
-          "config",
-          "tooling",
-          "done"
-        ],
-        [
-          174,
-          "سجل التحديثات",
-          "Changelog",
-          "wrap",
-          "tooling",
-          "done"
-        ],
-        [
-          175,
-          "سجل القرارات الهندسية",
-          "Architecture decisions",
-          "config",
-          "tooling",
-          "done"
-        ],
-        [
-          176,
-          "التعافي من الكوارث",
-          "Disaster recovery",
-          "config",
-          "ops",
-          "deferred"
-        ],
-        [
-          177,
-          "الرجوع للإصدارات",
-          "Rollback",
-          "config",
-          "ops",
-          "deferred"
-        ],
-        [
-          178,
-          "توليد الأكواد",
-          "Code generation",
-          "build",
-          "tooling",
-          "done"
-        ],
-        [
-          179,
-          "أدوات المطور",
-          "Developer CLI",
-          "build",
-          "tooling",
-          "in-progress"
-        ]
+        [162, "إعداد المشروع", "Project setup", "build", "tooling", "done"],
+        [163, "معايير الكتابة", "Code standards", "config", "tooling", "done"],
+        [164, "قواعد التسمية", "Naming convention", "config", "tooling", "done"],
+        [165, "إدارة المكتبات", "Dependencies", "config", "tooling", "done"],
+        [166, "الاختبارات", "Testing", "wrap", "tooling", "done"],
+        [167, "بيانات الاختبارات", "Test fixtures", "build", "tooling", "planned"],
+        [168, "البيانات الوهمية", "Mock data", "build", "tooling", "planned"],
+        [169, "التوثيق", "Documentation", "config", "tooling", "in-progress"],
+        [170, "قواعد وكلاء البرمجة", "AI coding rules", "config", "tooling", "done"],
+        [171, "الاختبار والنشر الآلي", "CI/CD", "config", "tooling", "in-progress"],
+        [172, "النشر", "Deployment", "config", "ops", "deferred"],
+        [173, "إدارة الإصدارات", "Version control", "config", "tooling", "done"],
+        [174, "سجل التحديثات", "Changelog", "wrap", "tooling", "done"],
+        [175, "سجل القرارات الهندسية", "Architecture decisions", "config", "tooling", "done"],
+        [176, "التعافي من الكوارث", "Disaster recovery", "config", "ops", "deferred"],
+        [177, "الرجوع للإصدارات", "Rollback", "config", "ops", "deferred"],
+        [178, "توليد الأكواد", "Code generation", "build", "tooling", "done"],
+        [179, "أدوات المطور", "Developer CLI", "build", "tooling", "in-progress"]
       ]
     },
     {
@@ -1540,70 +282,14 @@
       "ar": "تطبيقات الجوال",
       "en": "Mobile apps (Android & iOS)",
       "items": [
-        [
-          180,
-          "هيكل تطبيق الجوال",
-          "Mobile app shell",
-          "wrap",
-          "mobile",
-          "planned"
-        ],
-        [
-          181,
-          "مكونات الواجهة للجوال",
-          "Native UI components",
-          "build",
-          "ui-native",
-          "planned"
-        ],
-        [
-          182,
-          "محولات المنصات",
-          "Platform adapters (storage, network, crypto)",
-          "build",
-          "core",
-          "done"
-        ],
-        [
-          183,
-          "الإشعارات الفورية",
-          "Push notifications",
-          "wrap",
-          "mobile",
-          "planned"
-        ],
-        [
-          184,
-          "الروابط العميقة",
-          "Deep links & universal links",
-          "build",
-          "mobile",
-          "planned"
-        ],
-        [
-          185,
-          "أذونات الجهاز",
-          "Device permissions (camera, location)",
-          "wrap",
-          "mobile",
-          "planned"
-        ],
-        [
-          186,
-          "التخزين الآمن على الجهاز",
-          "Secure on-device storage",
-          "wrap",
-          "mobile",
-          "planned"
-        ],
-        [
-          187,
-          "الدخول بالبصمة",
-          "Biometric unlock",
-          "wrap",
-          "mobile",
-          "planned"
-        ],
+        [180, "هيكل تطبيق الجوال", "Mobile app shell", "wrap", "mobile", "planned"],
+        [181, "مكونات الواجهة للجوال", "Native UI components", "build", "ui-native", "planned"],
+        [182, "محولات المنصات", "Platform adapters (storage, network, crypto)", "build", "core", "done"],
+        [183, "الإشعارات الفورية", "Push notifications", "wrap", "mobile", "planned"],
+        [184, "الروابط العميقة", "Deep links & universal links", "build", "mobile", "planned"],
+        [185, "أذونات الجهاز", "Device permissions (camera, location)", "wrap", "mobile", "planned"],
+        [186, "التخزين الآمن على الجهاز", "Secure on-device storage", "wrap", "mobile", "planned"],
+        [187, "الدخول بالبصمة", "Biometric unlock", "wrap", "mobile", "planned"],
         [
           188,
           "إصدارات التطبيق والتحديث الإجباري",
@@ -1612,14 +298,7 @@
           "mobile",
           "planned"
         ],
-        [
-          189,
-          "النشر في المتاجر",
-          "App store release",
-          "config",
-          "ops",
-          "deferred"
-        ]
+        [189, "النشر في المتاجر", "App store release", "config", "ops", "deferred"]
       ]
     }
   ]
