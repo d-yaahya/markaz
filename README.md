@@ -8,7 +8,7 @@ markaz is independent of any one product. Apps install its packages; markaz know
 
 _Markaz_ (مركز) means "center" in Arabic. The project gathers the things every serious app needs into one place, so that each app does not rebuild them. This includes design tokens, UI components, layout, API conventions, database patterns, permissions, audit, files, localization and observability. Each of these has exactly one home in markaz, and apps use that home instead of writing their own.
 
-> **Status: early.** The foundation (tooling, conventions, CI) and `@markaz/tokens` are in place. Other packages are being built in the order below. Nothing is published to npm yet.
+> **Status: early.** All web and logic packages below have a first version with tests. Native UI and the mobile app shell wait for the mobile framework decision, and hosting and database choices are still open. Nothing is published to npm yet. See every component live in the [gallery](https://d-yaahya.github.io/markaz/).
 
 ## Principles
 
@@ -22,18 +22,19 @@ _Markaz_ (مركز) means "center" in Arabic. The project gathers the things eve
 
 ## Packages
 
-| Package                 | Owns                                                                                | Status        |
-| ----------------------- | ----------------------------------------------------------------------------------- | ------------- |
-| `@markaz/tokens`        | Colors, type, spacing, radii, shadows, motion, breakpoints, themes                  | Ready (0.0.0) |
-| `@markaz/ui`            | Web components, layout, RTL, accessibility                                          | Planned       |
-| `@markaz/ui-native`     | The same components for Android and iOS                                             | Planned       |
-| `@markaz/core`          | API client and server conventions, errors, validation, i18n, formatting, config     | Planned       |
-| `@markaz/db`            | Schema conventions, migrations, soft delete, IDs, import and export                 | Planned       |
-| `@markaz/auth`          | Authentication, multi-tenancy, roles, permissions, audit log                        | Planned       |
-| `@markaz/files`         | Upload, storage, image processing, validation                                       | Planned       |
-| `@markaz/engines`       | Workflow, approvals, state machines, notifications, escalation, QR, geo, AI gateway | Planned       |
-| `@markaz/observability` | Logging, tracing, health checks, metrics                                            | Planned       |
-| `@markaz/mobile`        | App shell, push, deep links, secure storage, biometrics, forced updates             | Planned       |
+| Package                 | Owns                                                                                | Status                                        |
+| ----------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------- |
+| `@markaz/tokens`        | Colors, type, spacing, radii, shadows, motion, breakpoints, themes                  | Ready (0.0.0)                                 |
+| `@markaz/ui`            | Web components, layout, RTL, accessibility                                          | Ready (0.0.0)                                 |
+| `@markaz/ui-native`     | The same components for Android and iOS                                             | Waits on the mobile framework choice          |
+| `@markaz/core`          | API client and server conventions, errors, validation, i18n, formatting, config     | Ready (0.0.0)                                 |
+| `@markaz/db`            | Schema conventions, migrations, soft delete, IDs, import and export                 | Ready (0.0.0)                                 |
+| `@markaz/auth`          | Authentication, multi-tenancy, roles, permissions, audit log                        | Ready (0.0.0)                                 |
+| `@markaz/files`         | Upload, storage, image processing, validation                                       | Ready (0.0.0)                                 |
+| `@markaz/engines`       | Workflow, approvals, state machines, notifications, escalation, QR, geo, AI gateway | Ready (0.0.0)                                 |
+| `@markaz/observability` | Logging, tracing, health checks, metrics                                            | Ready (0.0.0)                                 |
+| `@markaz/mobile`        | App shell, push, deep links, secure storage, biometrics, forced updates             | Logic ready; app shell waits on the framework |
+| `@markaz/testing`       | Seeded Arabic mock data in valid Saudi formats, fixture factories                   | Ready (0.0.0)                                 |
 
 ## Getting started
 
