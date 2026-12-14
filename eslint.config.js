@@ -40,7 +40,7 @@ export default tseslint.config(
   },
   {
     // Command-line tools and generators print to stdout by design.
-    files: ['tools/**/*.ts', 'packages/*/scripts/**/*.ts'],
+    files: ['tools/**/*.ts', 'packages/*/scripts/**/*.ts', 'packages/observability/src/logger.ts'],
     rules: { 'no-console': 'off' },
   },
   {

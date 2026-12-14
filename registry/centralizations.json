@@ -161,7 +161,7 @@
         [98, "الخصوصية", "Privacy", "config", "auth", "done"],
         [99, "ترويسات الأمان", "Security headers", "build", "core", "done"],
         [100, "إخفاء البيانات الحساسة", "Data masking", "build", "auth", "done"],
-        [101, "المراقبة الأمنية", "Security monitoring", "build", "observability", "planned"]
+        [101, "المراقبة الأمنية", "Security monitoring", "build", "observability", "done"]
       ]
     },
     {
@@ -212,19 +212,19 @@
       "ar": "التحليل والأداء والتتبع",
       "en": "Analytics, performance & tracing",
       "items": [
-        [131, "تحليل الاستخدام", "Analytics", "wrap", "observability", "planned"],
-        [132, "تتبع الأحداث", "Event tracking", "build", "observability", "planned"],
-        [133, "الأداء", "Performance", "build", "observability", "planned"],
+        [131, "تحليل الاستخدام", "Analytics", "wrap", "observability", "done"],
+        [132, "تتبع الأحداث", "Event tracking", "build", "observability", "done"],
+        [133, "الأداء", "Performance", "build", "observability", "in-progress"],
         [134, "مراقبة النظام", "Monitoring", "config", "ops", "deferred"],
-        [135, "السجلات البرمجية", "Logging", "wrap", "observability", "planned"],
-        [136, "تتبع الأعطال", "Error tracking", "wrap", "observability", "planned"],
-        [137, "فحص سلامة الخدمات", "Health checks", "build", "observability", "planned"],
-        [138, "تتبع الطلبات", "Distributed tracing", "wrap", "observability", "planned"],
+        [135, "السجلات البرمجية", "Logging", "wrap", "observability", "done"],
+        [136, "تتبع الأعطال", "Error tracking", "wrap", "observability", "done"],
+        [137, "فحص سلامة الخدمات", "Health checks", "build", "observability", "done"],
+        [138, "تتبع الطلبات", "Distributed tracing", "wrap", "observability", "done"],
         [139, "محرك المؤشرات", "KPI engine", "build", "engines", "done"],
         [140, "محرك التقارير", "Reporting engine", "build", "engines", "done"],
         [141, "محرك التنبيهات", "Alerts engine", "build", "engines", "done"],
         [142, "محرك البحث", "Search engine", "wrap", "engines", "in-progress"],
-        [143, "قياس الاستهلاك", "Usage metrics", "build", "observability", "planned"]
+        [143, "قياس الاستهلاك", "Usage metrics", "build", "observability", "done"]
       ]
     },
     {

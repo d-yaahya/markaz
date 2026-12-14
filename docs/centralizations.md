@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**112 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**120 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 55 |
-| In progress | 15 |
-| Done | 112 |
+| Planned | 46 |
+| In progress | 16 |
+| Done | 120 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -157,7 +157,7 @@
 | 98 | Privacy | الخصوصية | config | `auth` | Done |
 | 99 | Security headers | ترويسات الأمان | build | `core` | Done |
 | 100 | Data masking | إخفاء البيانات الحساسة | build | `auth` | Done |
-| 101 | Security monitoring | المراقبة الأمنية | build | `observability` | Planned |
+| 101 | Security monitoring | المراقبة الأمنية | build | `observability` | Done |
 
 ## 07. Files & images | الملفات والصور
 
@@ -202,19 +202,19 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 131 | Analytics | تحليل الاستخدام | wrap | `observability` | Planned |
-| 132 | Event tracking | تتبع الأحداث | build | `observability` | Planned |
-| 133 | Performance | الأداء | build | `observability` | Planned |
+| 131 | Analytics | تحليل الاستخدام | wrap | `observability` | Done |
+| 132 | Event tracking | تتبع الأحداث | build | `observability` | Done |
+| 133 | Performance | الأداء | build | `observability` | In progress |
 | 134 | Monitoring | مراقبة النظام | config | `ops` | Deferred |
-| 135 | Logging | السجلات البرمجية | wrap | `observability` | Planned |
-| 136 | Error tracking | تتبع الأعطال | wrap | `observability` | Planned |
-| 137 | Health checks | فحص سلامة الخدمات | build | `observability` | Planned |
-| 138 | Distributed tracing | تتبع الطلبات | wrap | `observability` | Planned |
+| 135 | Logging | السجلات البرمجية | wrap | `observability` | Done |
+| 136 | Error tracking | تتبع الأعطال | wrap | `observability` | Done |
+| 137 | Health checks | فحص سلامة الخدمات | build | `observability` | Done |
+| 138 | Distributed tracing | تتبع الطلبات | wrap | `observability` | Done |
 | 139 | KPI engine | محرك المؤشرات | build | `engines` | Done |
 | 140 | Reporting engine | محرك التقارير | build | `engines` | Done |
 | 141 | Alerts engine | محرك التنبيهات | build | `engines` | Done |
 | 142 | Search engine | محرك البحث | wrap | `engines` | In progress |
-| 143 | Usage metrics | قياس الاستهلاك | build | `observability` | Planned |
+| 143 | Usage metrics | قياس الاستهلاك | build | `observability` | Done |
 
 ## 10. Reusable engines | المحركات العامة
 
