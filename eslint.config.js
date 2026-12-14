@@ -1,7 +1,24 @@
 // @ts-check
 import js from '@eslint/js';
 import prettier from 'eslint-config-prettier';
+import reactHooks from 'eslint-plugin-react-hooks';
 import tseslint from 'typescript-eslint';
+
+const browserOnly = [
+  'window',
+  'document',
+  'navigator',
+  'localStorage',
+  'sessionStorage',
+  'location',
+  'history',
+  'HTMLElement',
+  'alert',
+  'confirm',
+].map((name) => ({
+  name,
+  message: 'Logic packages are platform-agnostic (ADR-0009). Use an adapter from @markaz/core.',
+}));
 
 export default tseslint.config(
   { ignores: ['**/node_modules/**', '**/dist/**', '**/coverage/**', '.changeset/**'] },
@@ -43,6 +60,17 @@ export default tseslint.config(
         },
       ],
     },
+  },
+  {
+    // Platform-agnostic logic packages (ADR-0009).
+    files: ['packages/{core,auth,db,engines,observability,mobile,files,testing}/src/**/*.ts'],
+    ignores: ['**/*.test.ts', '**/server/**', '**/node/**'],
+    rules: { 'no-restricted-globals': ['error', ...browserOnly] },
+  },
+  {
+    files: ['packages/ui/**/*.{ts,tsx}'],
+    plugins: { 'react-hooks': reactHooks },
+    rules: { 'react-hooks/rules-of-hooks': 'error', 'react-hooks/exhaustive-deps': 'error' },
   },
   {
     // Config files are required by their tools to use default exports.

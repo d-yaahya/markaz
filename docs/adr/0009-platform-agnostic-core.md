@@ -13,7 +13,7 @@ Apps built on markaz will need native Android and iOS apps as well as web apps. 
   - _Logic_ packages (`tokens` source, `core`, `auth` client rules, `engines` rules) are pure TypeScript with no DOM, no Node built-ins and no platform globals.
   - _Platform_ packages (`ui` for web, `ui-native` and `mobile` for Android and iOS) depend on logic, never the reverse.
   - _Server_ packages (`db`, server parts of `auth`, `files`, `observability`) run only on the server.
-- **Enforced.** New packages get a tsconfig with `lib: ["ES2023"]` and `types: []`, so using `window`, `document` or `node:*` fails the typecheck. Platform packages opt in to DOM or Node explicitly.
+- **Enforced.** Logic packages may use the web-standard APIs that browsers, Node.js and React Native share (`fetch`, `URL`, `Request`, `Response`, `crypto`, `TextEncoder`). Their tsconfig has `types: []`, so `node:*` imports fail the typecheck, and a lint rule forbids browser-only globals (`window`, `document`, `localStorage` and similar). Platform packages opt in to Node or the DOM explicitly.
 - **Adapters.** Storage, secure storage, network status, crypto and notifications are interfaces in `core`, with web, server and native implementations.
 - **Tokens are data.** Tokens are authored once as typed TypeScript objects with no platform code. They are exported to CSS custom properties for the web, used directly as typed objects on native, and exported as JSON in the W3C Design Tokens format for design tools. Sizes are unitless numbers; each platform converts them.
 - **API first.** Mobile apps reach data only through the versioned API (item 51), with token-based auth that does not rely on browser cookies. The API never assumes a browser.

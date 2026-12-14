@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**24 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**54 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 155 |
-| In progress | 3 |
-| Done | 24 |
+| Planned | 124 |
+| In progress | 4 |
+| Done | 54 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -86,7 +86,7 @@
 | 42 | Navigation | التنقل | build | `ui` | Planned |
 | 43 | Breadcrumb | المسار التنقلي | build | `ui` | Planned |
 | 44 | Page templates (create, edit, view) | قوالب الصفحات | build | `ui` | Planned |
-| 45 | Routes | المسارات | build | `core` | Planned |
+| 45 | Routes | المسارات | build | `core` | Done |
 | 46 | Direction (RTL/LTR) | اتجاه الواجهة | build | `ui` | Planned |
 | 47 | Accessibility | إمكانية الوصول | build | `ui` | Planned |
 
@@ -94,25 +94,25 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 48 | API client | عميل الواجهات | build | `core` | Planned |
-| 49 | API server | خادم الواجهات | build | `core` | Planned |
-| 50 | API endpoints | نقاط الاتصال | build | `core` | Planned |
-| 51 | API versioning | إصدارات الواجهات | build | `core` | Planned |
-| 52 | Middleware | المعالجات الوسيطة | build | `core` | Planned |
-| 53 | Services | الخدمات | build | `core` | Planned |
+| 48 | API client | عميل الواجهات | build | `core` | Done |
+| 49 | API server | خادم الواجهات | build | `core` | Done |
+| 50 | API endpoints | نقاط الاتصال | build | `core` | Done |
+| 51 | API versioning | إصدارات الواجهات | build | `core` | Done |
+| 52 | Middleware | المعالجات الوسيطة | build | `core` | Done |
+| 53 | Services | الخدمات | build | `core` | Done |
 | 54 | Repositories | طبقة الوصول للبيانات | build | `db` | Planned |
-| 55 | Business logic layer (pattern) | طبقة قواعد العمل | config | `core` | Planned |
-| 56 | Validation | التحقق من البيانات | wrap | `core` | Planned |
-| 57 | Types | الأنواع | build | `core` | Planned |
-| 58 | Schemas | المخططات | wrap | `core` | Planned |
-| 59 | Constants | الثوابت | build | `core` | Planned |
-| 60 | Utilities | الأدوات المشتركة | build | `core` | Planned |
+| 55 | Business logic layer (pattern) | طبقة قواعد العمل | config | `core` | Done |
+| 56 | Validation | التحقق من البيانات | wrap | `core` | Done |
+| 57 | Types | الأنواع | build | `core` | Done |
+| 58 | Schemas | المخططات | wrap | `core` | Done |
+| 59 | Constants | الثوابت | build | `core` | Done |
+| 60 | Utilities | الأدوات المشتركة | build | `core` | Done |
 | 61 | UI hooks | الوظائف المشتركة للواجهات | build | `ui` | Planned |
-| 62 | Error handling | معالجة الأخطاء | build | `core` | Planned |
-| 63 | API response shape | توحيد الاستجابات | build | `core` | Planned |
+| 62 | Error handling | معالجة الأخطاء | build | `core` | Done |
+| 63 | API response shape | توحيد الاستجابات | build | `core` | Done |
 | 64 | State management | إدارة الحالة | wrap | `ui` | Planned |
-| 65 | Cache | التخزين المؤقت | wrap | `core` | Planned |
-| 66 | Retry | إعادة المحاولة | build | `core` | Planned |
+| 65 | Cache | التخزين المؤقت | wrap | `core` | Done |
+| 66 | Retry | إعادة المحاولة | build | `core` | Done |
 | 67 | Webhooks | أحداث التكامل | build | `engines` | Planned |
 | 68 | Background jobs | المهام الخلفية | wrap | `engines` | Planned |
 | 69 | Queues | الطوابير | wrap | `engines` | Planned |
@@ -153,9 +153,9 @@
 | 94 | Secrets | المفاتيح السرية | config | `ops` | Planned |
 | 95 | Audit log | سجل التدقيق | build | `auth` | Planned |
 | 96 | Activity log | سجل النشاط | build | `auth` | Planned |
-| 97 | Rate limiting | تحديد معدل الطلبات | build | `core` | Planned |
+| 97 | Rate limiting | تحديد معدل الطلبات | build | `core` | Done |
 | 98 | Privacy | الخصوصية | config | `auth` | Planned |
-| 99 | Security headers | ترويسات الأمان | build | `core` | Planned |
+| 99 | Security headers | ترويسات الأمان | build | `core` | Done |
 | 100 | Data masking | إخفاء البيانات الحساسة | build | `auth` | Planned |
 | 101 | Security monitoring | المراقبة الأمنية | build | `observability` | Planned |
 
@@ -181,20 +181,20 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 115 | Localization | إدارة اللغات | wrap | `core` | Planned |
-| 116 | UI text | النصوص المتكررة | build | `core` | Planned |
-| 117 | Error messages | رسائل الأخطاء | build | `core` | Planned |
+| 115 | Localization | إدارة اللغات | wrap | `core` | Done |
+| 116 | UI text | النصوص المتكررة | build | `core` | In progress |
+| 117 | Error messages | رسائل الأخطاء | build | `core` | Done |
 | 118 | Notification templates | قوالب الإشعارات | build | `engines` | Planned |
 | 119 | Email templates | قوالب البريد | build | `engines` | Planned |
 | 120 | SMS templates | قوالب الرسائل النصية | build | `engines` | Planned |
-| 121 | Date & time (Hijri/Gregorian) | التاريخ والوقت | build | `core` | Planned |
-| 122 | Currency | العملات | build | `core` | Planned |
-| 123 | Numbers | الأرقام | build | `core` | Planned |
-| 124 | Units | وحدات القياس | build | `core` | Planned |
-| 125 | App config | إعدادات التطبيق | build | `core` | Planned |
-| 126 | Environment | بيئات التشغيل | build | `core` | Planned |
-| 127 | Feature flags | تشغيل الميزات | build | `core` | Planned |
-| 128 | System settings | إعدادات المنظومة | build | `core` | Planned |
+| 121 | Date & time (Hijri/Gregorian) | التاريخ والوقت | build | `core` | Done |
+| 122 | Currency | العملات | build | `core` | Done |
+| 123 | Numbers | الأرقام | build | `core` | Done |
+| 124 | Units | وحدات القياس | build | `core` | Done |
+| 125 | App config | إعدادات التطبيق | build | `core` | Done |
+| 126 | Environment | بيئات التشغيل | build | `core` | Done |
+| 127 | Feature flags | تشغيل الميزات | build | `core` | Done |
+| 128 | System settings | إعدادات المنظومة | build | `core` | Done |
 | 129 | Organization settings | إعدادات الجهة | build | `auth` | Planned |
 | 130 | User preferences | تفضيلات المستخدم | build | `auth` | Planned |
 
@@ -268,7 +268,7 @@
 | ---: | --- | --- | --- | --- | --- |
 | 180 | Mobile app shell | هيكل تطبيق الجوال | wrap | `mobile` | Planned |
 | 181 | Native UI components | مكونات الواجهة للجوال | build | `ui-native` | Planned |
-| 182 | Platform adapters (storage, network, crypto) | محولات المنصات | build | `core` | Planned |
+| 182 | Platform adapters (storage, network, crypto) | محولات المنصات | build | `core` | Done |
 | 183 | Push notifications | الإشعارات الفورية | wrap | `mobile` | Planned |
 | 184 | Deep links & universal links | الروابط العميقة | build | `mobile` | Planned |
 | 185 | Device permissions (camera, location) | أذونات الجهاز | wrap | `mobile` | Planned |

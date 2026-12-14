@@ -27,7 +27,7 @@ describe('new-package', () => {
     const ts = JSON.parse(readFileSync(join(dir, 'tsconfig.json'), 'utf8')) as {
       compilerOptions: { lib: string[]; types: string[] };
     };
-    expect(ts.compilerOptions.lib).toEqual(['ES2023']);
+    expect(ts.compilerOptions.lib).toEqual(['ES2023', 'DOM']);
     expect(ts.compilerOptions.types).toEqual([]);
     expect(() => scaffold(root, 'data-table', 'again')).toThrow(/already exists/);
   });

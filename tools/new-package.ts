@@ -24,18 +24,18 @@ export function packageFiles(name: string, description: string): Record<string, 
     sideEffects: false,
     exports: { '.': './src/index.ts' },
     files: ['src', '!src/**/*.test.ts'],
-    scripts: { test: 'vitest run' },
+    scripts: { typecheck: 'tsc -p tsconfig.json' },
   };
 
   return {
     'package.json': JSON.stringify(pkg, null, 2) + '\n',
-    // Platform-agnostic by default (ADR-0009): no DOM and no Node types, so the
-    // package runs on the web, on the server and in React Native alike.
+    // Platform-agnostic by default (ADR-0009): web-standard APIs (fetch, URL,
+    // crypto) but no Node types; lint blocks browser-only globals.
     'tsconfig.json':
       JSON.stringify(
         {
           extends: '../../tsconfig.base.json',
-          compilerOptions: { lib: ['ES2023'], types: [] },
+          compilerOptions: { lib: ['ES2023', 'DOM'], types: [] },
           include: ['src'],
         },
         null,
