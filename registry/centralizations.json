@@ -16,6 +16,7 @@
     "engines",
     "observability",
     "mobile",
+    "testing",
     "tooling",
     "ops"
   ],
@@ -262,8 +263,8 @@
         [164, "قواعد التسمية", "Naming convention", "config", "tooling", "done"],
         [165, "إدارة المكتبات", "Dependencies", "config", "tooling", "done"],
         [166, "الاختبارات", "Testing", "wrap", "tooling", "done"],
-        [167, "بيانات الاختبارات", "Test fixtures", "build", "tooling", "planned"],
-        [168, "البيانات الوهمية", "Mock data", "build", "tooling", "planned"],
+        [167, "بيانات الاختبارات", "Test fixtures", "build", "testing", "done"],
+        [168, "البيانات الوهمية", "Mock data", "build", "testing", "done"],
         [169, "التوثيق", "Documentation", "config", "tooling", "in-progress"],
         [170, "قواعد وكلاء البرمجة", "AI coding rules", "config", "tooling", "done"],
         [171, "الاختبار والنشر الآلي", "CI/CD", "config", "tooling", "in-progress"],

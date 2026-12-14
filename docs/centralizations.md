@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**153 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**155 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 6 |
+| Planned | 4 |
 | In progress | 21 |
-| Done | 153 |
+| Done | 155 |
 | Deferred | 9 |
 
 | Package | Items |
@@ -23,7 +23,8 @@
 | `engines` | 29 |
 | `observability` | 9 |
 | `mobile` | 7 |
-| `tooling` | 15 |
+| `testing` | 2 |
+| `tooling` | 13 |
 | `ops` | 8 |
 
 **Types:** `build`: Original markaz code; `wrap`: A proven library behind a markaz API; `config`: Configuration and written guidance, little or no code.
@@ -248,8 +249,8 @@
 | 164 | Naming convention | قواعد التسمية | config | `tooling` | Done |
 | 165 | Dependencies | إدارة المكتبات | config | `tooling` | Done |
 | 166 | Testing | الاختبارات | wrap | `tooling` | Done |
-| 167 | Test fixtures | بيانات الاختبارات | build | `tooling` | Planned |
-| 168 | Mock data | البيانات الوهمية | build | `tooling` | Planned |
+| 167 | Test fixtures | بيانات الاختبارات | build | `testing` | Done |
+| 168 | Mock data | البيانات الوهمية | build | `testing` | Done |
 | 169 | Documentation | التوثيق | config | `tooling` | In progress |
 | 170 | AI coding rules | قواعد وكلاء البرمجة | config | `tooling` | Done |
 | 171 | CI/CD | الاختبار والنشر الآلي | config | `tooling` | In progress |
