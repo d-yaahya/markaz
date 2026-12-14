@@ -2,13 +2,13 @@
 
 # Centralizations | المركزيات
 
-**78 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**101 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 93 |
-| In progress | 11 |
-| Done | 78 |
+| Planned | 66 |
+| In progress | 15 |
+| Done | 101 |
 | Deferred | 7 |
 
 | Package | Items |
@@ -113,9 +113,9 @@
 | 64 | State management | إدارة الحالة | wrap | `ui` | Planned |
 | 65 | Cache | التخزين المؤقت | wrap | `core` | Done |
 | 66 | Retry | إعادة المحاولة | build | `core` | Done |
-| 67 | Webhooks | أحداث التكامل | build | `engines` | Planned |
-| 68 | Background jobs | المهام الخلفية | wrap | `engines` | Planned |
-| 69 | Queues | الطوابير | wrap | `engines` | Planned |
+| 67 | Webhooks | أحداث التكامل | build | `engines` | Done |
+| 68 | Background jobs | المهام الخلفية | wrap | `engines` | Done |
+| 69 | Queues | الطوابير | wrap | `engines` | Done |
 | 70 | Real-time | التحديثات اللحظية | wrap | `engines` | Planned |
 
 ## 05. Database | قاعدة البيانات
@@ -184,9 +184,9 @@
 | 115 | Localization | إدارة اللغات | wrap | `core` | Done |
 | 116 | UI text | النصوص المتكررة | build | `core` | In progress |
 | 117 | Error messages | رسائل الأخطاء | build | `core` | Done |
-| 118 | Notification templates | قوالب الإشعارات | build | `engines` | Planned |
-| 119 | Email templates | قوالب البريد | build | `engines` | Planned |
-| 120 | SMS templates | قوالب الرسائل النصية | build | `engines` | Planned |
+| 118 | Notification templates | قوالب الإشعارات | build | `engines` | Done |
+| 119 | Email templates | قوالب البريد | build | `engines` | In progress |
+| 120 | SMS templates | قوالب الرسائل النصية | build | `engines` | Done |
 | 121 | Date & time (Hijri/Gregorian) | التاريخ والوقت | build | `core` | Done |
 | 122 | Currency | العملات | build | `core` | Done |
 | 123 | Numbers | الأرقام | build | `core` | Done |
@@ -210,9 +210,9 @@
 | 136 | Error tracking | تتبع الأعطال | wrap | `observability` | Planned |
 | 137 | Health checks | فحص سلامة الخدمات | build | `observability` | Planned |
 | 138 | Distributed tracing | تتبع الطلبات | wrap | `observability` | Planned |
-| 139 | KPI engine | محرك المؤشرات | build | `engines` | Planned |
-| 140 | Reporting engine | محرك التقارير | build | `engines` | Planned |
-| 141 | Alerts engine | محرك التنبيهات | build | `engines` | Planned |
+| 139 | KPI engine | محرك المؤشرات | build | `engines` | Done |
+| 140 | Reporting engine | محرك التقارير | build | `engines` | Done |
+| 141 | Alerts engine | محرك التنبيهات | build | `engines` | Done |
 | 142 | Search engine | محرك البحث | wrap | `engines` | In progress |
 | 143 | Usage metrics | قياس الاستهلاك | build | `observability` | Planned |
 
@@ -220,24 +220,24 @@
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 144 | Workflow engine | محرك سير العمل | build | `engines` | Planned |
-| 145 | Approval engine | محرك الاعتمادات | build | `engines` | Planned |
-| 146 | Status (state machine) engine | محرك الحالات | build | `engines` | Planned |
-| 147 | Rules & scoring engine | محرك القواعد والتقييم | build | `engines` | Planned |
-| 148 | Ticketing & requests engine | محرك التذاكر والطلبات | build | `engines` | Planned |
-| 149 | Field forms & checklists | النماذج الميدانية وقوائم التحقق | build | `engines` | Planned |
-| 150 | Verified evidence capture | التوثيق الموثّق بالموقع والوقت | build | `engines` | Planned |
-| 151 | Timeline engine | الجداول الزمنية | build | `engines` | Planned |
-| 152 | QR engine | رموز QR | build | `engines` | Planned |
-| 153 | Geolocation | الإحداثيات والمواقع | build | `engines` | Planned |
-| 154 | GIS | البيانات الجغرافية | wrap | `engines` | Planned |
-| 155 | Notification engine | محرك الإشعارات | build | `engines` | Planned |
-| 156 | Escalation engine | محرك التصعيد | build | `engines` | Planned |
-| 157 | Integration engine | محرك التكامل | build | `engines` | Planned |
-| 158 | AI gateway | بوابة الذكاء الاصطناعي | build | `engines` | Planned |
-| 159 | AI prompts | تعليمات الذكاء الاصطناعي | build | `engines` | Planned |
-| 160 | AI evaluation | تقييم الذكاء الاصطناعي | build | `engines` | Planned |
-| 161 | Offline sync | المزامنة دون إنترنت | wrap | `engines` | Planned |
+| 144 | Workflow engine | محرك سير العمل | build | `engines` | In progress |
+| 145 | Approval engine | محرك الاعتمادات | build | `engines` | Done |
+| 146 | Status (state machine) engine | محرك الحالات | build | `engines` | Done |
+| 147 | Rules & scoring engine | محرك القواعد والتقييم | build | `engines` | Done |
+| 148 | Ticketing & requests engine | محرك التذاكر والطلبات | build | `engines` | Done |
+| 149 | Field forms & checklists | النماذج الميدانية وقوائم التحقق | build | `engines` | Done |
+| 150 | Verified evidence capture | التوثيق الموثّق بالموقع والوقت | build | `engines` | Done |
+| 151 | Timeline engine | الجداول الزمنية | build | `engines` | Done |
+| 152 | QR engine | رموز QR | build | `engines` | Done |
+| 153 | Geolocation | الإحداثيات والمواقع | build | `engines` | Done |
+| 154 | GIS | البيانات الجغرافية | wrap | `engines` | In progress |
+| 155 | Notification engine | محرك الإشعارات | build | `engines` | Done |
+| 156 | Escalation engine | محرك التصعيد | build | `engines` | Done |
+| 157 | Integration engine | محرك التكامل | build | `engines` | In progress |
+| 158 | AI gateway | بوابة الذكاء الاصطناعي | build | `engines` | Done |
+| 159 | AI prompts | تعليمات الذكاء الاصطناعي | build | `engines` | Done |
+| 160 | AI evaluation | تقييم الذكاء الاصطناعي | build | `engines` | Done |
+| 161 | Offline sync | المزامنة دون إنترنت | wrap | `engines` | Done |
 
 ## 11. Development, testing & delivery | التطوير والاختبار والنشر
 

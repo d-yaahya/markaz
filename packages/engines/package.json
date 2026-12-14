@@ -1,0 +1,24 @@
+{
+  "name": "@markaz/engines",
+  "version": "0.0.0",
+  "description": "Reusable engines: state machines, approvals, rules and scoring, tickets and SLAs, field forms, evidence, geo, timelines, QR, notifications, webhooks, queues, AI gateway and offline sync.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server/index.ts"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p src/server/tsconfig.json"
+  },
+  "dependencies": {
+    "@markaz/core": "^0.0.0",
+    "qrcode-generator": "^2.0.4",
+    "@markaz/db": "^0.0.0"
+  }
+}
