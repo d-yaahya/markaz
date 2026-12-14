@@ -24,6 +24,11 @@ describe('new-package', () => {
     expect(pkg.name).toBe('@markaz/data-table');
     expect(pkg.type).toBe('module');
     expect(existsSync(join(dir, 'src/index.ts'))).toBe(true);
+    const ts = JSON.parse(readFileSync(join(dir, 'tsconfig.json'), 'utf8')) as {
+      compilerOptions: { lib: string[]; types: string[] };
+    };
+    expect(ts.compilerOptions.lib).toEqual(['ES2023']);
+    expect(ts.compilerOptions.types).toEqual([]);
     expect(() => scaffold(root, 'data-table', 'again')).toThrow(/already exists/);
   });
 });

@@ -5,7 +5,7 @@
 
 ## Context
 
-markaz's first users are Saudi government and enterprise projects. Data about citizens and government entities may be subject to residency and protection rules, including the Personal Data Protection Law (PDPL) and National Cybersecurity Authority controls. Hosting may therefore have to be inside the Kingdom, on government or local cloud infrastructure. That can rule out some managed services. The hosting choice for each project has not been made yet.
+markaz is meant for government and enterprise apps, many of them in Saudi Arabia. Personal and government data may be subject to residency and protection rules, including the Personal Data Protection Law (PDPL) and National Cybersecurity Authority controls. Hosting may therefore have to be inside the Kingdom, on government or local cloud infrastructure. That can rule out some managed services. The hosting choice for each project has not been made yet.
 
 ## Decision
 

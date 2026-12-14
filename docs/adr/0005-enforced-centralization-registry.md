@@ -1,6 +1,6 @@
 # 0005. A single registry of centralizations, enforced by tooling
 
-- **Status:** Accepted
+- **Status:** Accepted, amended by [0008](0008-product-agnostic.md)
 - **Date:** 2026-12-14
 
 ## Context
@@ -9,10 +9,10 @@ A centralization only helps if everyone uses it. Over time, and with many contri
 
 ## Decision
 
-- `registry/centralizations.json` lists all 185 centralizations, each with a type (`build`, `wrap`, `config`, `app`), an owning package and a status. It is the single source of truth.
+- `registry/centralizations.json` lists every centralization, each with a type (`build`, `wrap` or `config`), an owning package and a status. It is the single source of truth.
 - `docs/centralizations.md` is generated from it, and CI fails if the two differ.
 - As each package lands, it ships lint rules or CI checks that block bypassing it, such as forbidding color literals outside `@markaz/tokens`.
-- Items of type `app` are domain-specific, for example the project, inspection and complaint engines. They live in the consuming app and are listed here only to show the boundary.
+- The registry holds only reusable items. Product-specific logic is out of scope (ADR-0008).
 
 ## Consequences
 

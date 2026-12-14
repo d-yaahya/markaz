@@ -29,8 +29,18 @@ export function packageFiles(name: string, description: string): Record<string, 
 
   return {
     'package.json': JSON.stringify(pkg, null, 2) + '\n',
+    // Platform-agnostic by default (ADR-0009): no DOM and no Node types, so the
+    // package runs on the web, on the server and in React Native alike.
     'tsconfig.json':
-      JSON.stringify({ extends: '../../tsconfig.base.json', include: ['src'] }, null, 2) + '\n',
+      JSON.stringify(
+        {
+          extends: '../../tsconfig.base.json',
+          compilerOptions: { lib: ['ES2023'], types: [] },
+          include: ['src'],
+        },
+        null,
+        2,
+      ) + '\n',
     'README.md': `# ${SCOPE}/${name}\n\n${description}\n\n## Usage\n\n\`\`\`ts\nimport {} from '${SCOPE}/${name}';\n\`\`\`\n`,
     'src/index.ts': `/** ${description} */\nexport {};\n`,
   };

@@ -1,5 +1,5 @@
 /**
- * Registry of the 185 centralizations.
+ * Registry of the centralizations.
  *
  * registry/centralizations.json is the single source of truth. This module
  * validates it and renders docs/centralizations.md from it.
@@ -54,8 +54,6 @@ export function validate(reg: Registry): string[] {
       if (!types.includes(type)) errors.push(`${where}: unknown type "${type}"`);
       if (!reg.packages.includes(pkg)) errors.push(`${where}: unknown package "${pkg}"`);
       if (!reg.statuses.includes(status)) errors.push(`${where}: unknown status "${status}"`);
-      if ((type === 'app') !== (pkg === 'app'))
-        errors.push(`${where}: type "app" and package "app" go together`);
       seen.add(id);
       expected = id + 1;
     }

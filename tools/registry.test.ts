@@ -7,9 +7,10 @@ const reg = JSON.parse(
 ) as Registry;
 
 describe('registry', () => {
-  it('holds 185 valid items numbered 1..185', () => {
+  it('holds valid items numbered 1..n with no gaps', () => {
     expect(validate(reg)).toEqual([]);
-    expect(reg.sections.flatMap((s) => s.items)).toHaveLength(185);
+    const items = reg.sections.flatMap((s) => s.items);
+    expect(items.at(-1)?.[0]).toBe(items.length);
   });
 
   it('reports duplicates, gaps and unknown values', () => {
@@ -23,7 +24,7 @@ describe('registry', () => {
           items: [
             [1, 'أ', 'A', 'build', 'tokens', 'done'],
             [1, 'ب', 'B', 'nope', 'nowhere', 'maybe'],
-            [5, 'ج', 'C', 'app', 'ui', 'planned'],
+            [5, 'ج', 'C', 'build', 'ui', 'planned'],
           ],
         },
       ],
@@ -34,12 +35,12 @@ describe('registry', () => {
     expect(errors).toContain('unknown type "nope"');
     expect(errors).toContain('unknown package "nowhere"');
     expect(errors).toContain('unknown status "maybe"');
-    expect(errors).toContain('go together');
   });
 
   it('renders every item into the markdown', () => {
     const md = render(reg);
-    expect(md).toContain('| 185 | Developer CLI |');
+    expect(md).toContain('| Developer CLI |');
+    expect(md).toContain('## 12. Mobile apps (Android & iOS)');
     expect(md).toContain('## 11. Development, testing & delivery');
   });
 });

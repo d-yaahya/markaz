@@ -2,30 +2,31 @@
 
 # Centralizations | المركزيات
 
-**10 of 185 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
+**10 of 189 done.** Each item has exactly one home. Code that needs one of these uses that home and never re-implements it.
 
 | Status | Count |
 | --- | ---: |
-| Planned | 166 |
+| Planned | 169 |
 | In progress | 3 |
 | Done | 10 |
-| Deferred | 6 |
+| Deferred | 7 |
 
 | Package | Items |
 | --- | ---: |
 | `tokens` | 14 |
 | `ui` | 34 |
-| `core` | 29 |
+| `ui-native` | 1 |
+| `core` | 31 |
 | `db` | 14 |
 | `auth` | 15 |
 | `files` | 12 |
-| `engines` | 25 |
+| `engines` | 29 |
 | `observability` | 9 |
+| `mobile` | 7 |
 | `tooling` | 15 |
-| `ops` | 7 |
-| `app` | 11 |
+| `ops` | 8 |
 
-**Types:** `build`: Original markaz code; `wrap`: A proven library behind a markaz API; `config`: Configuration and written guidance, little or no code; `app`: Domain-specific; lives in the consuming app, not in markaz.
+**Types:** `build`: Original markaz code; `wrap`: A proven library behind a markaz API; `config`: Configuration and written guidance, little or no code.
 
 ## 01. Identity & design system | الهوية ونظام التصميم
 
@@ -100,7 +101,7 @@
 | 52 | Middleware | المعالجات الوسيطة | build | `core` | Planned |
 | 53 | Services | الخدمات | build | `core` | Planned |
 | 54 | Repositories | طبقة الوصول للبيانات | build | `db` | Planned |
-| 55 | Business logic | قواعد العمل | app | `app` | Planned |
+| 55 | Business logic layer (pattern) | طبقة قواعد العمل | config | `core` | Planned |
 | 56 | Validation | التحقق من البيانات | wrap | `core` | Planned |
 | 57 | Types | الأنواع | build | `core` | Planned |
 | 58 | Schemas | المخططات | wrap | `core` | Planned |
@@ -215,54 +216,63 @@
 | 142 | Search engine | محرك البحث | wrap | `engines` | Planned |
 | 143 | Usage metrics | قياس الاستهلاك | build | `observability` | Planned |
 
-## 10. Engines & Shafafiah domain | المحركات وخاصة شفافية
+## 10. Reusable engines | المحركات العامة
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 144 | Project engine | محرك المشاريع | app | `app` | Planned |
-| 145 | Workflow engine | محرك سير العمل | build | `engines` | Planned |
-| 146 | Approval engine | محرك الاعتمادات | build | `engines` | Planned |
-| 147 | Status (state machine) engine | محرك الحالات | build | `engines` | Planned |
-| 148 | Progress engine | محرك الإنجاز | app | `app` | Planned |
-| 149 | Risk engine | محرك المخاطر | app | `app` | Planned |
-| 150 | Inspection engine | محرك التفتيش | app | `app` | Planned |
-| 151 | Compliance engine | محرك الامتثال | app | `app` | Planned |
-| 152 | Violation engine | محرك المخالفات | app | `app` | Planned |
-| 153 | Complaint engine | محرك البلاغات | app | `app` | Planned |
-| 154 | Contract engine | محرك العقود | app | `app` | Planned |
-| 155 | Financial engine | المحرك المالي | app | `app` | Planned |
-| 156 | Timeline engine | الجداول الزمنية | build | `engines` | Planned |
-| 157 | QR engine | رموز QR | build | `engines` | Planned |
-| 158 | Geolocation | الإحداثيات والمواقع | build | `engines` | Planned |
-| 159 | GIS | البيانات الجغرافية | wrap | `engines` | Planned |
-| 160 | Evidence engine | توثيق الأدلة الميدانية | app | `app` | Planned |
-| 161 | Notification engine | محرك الإشعارات | build | `engines` | Planned |
-| 162 | Escalation engine | محرك التصعيد | build | `engines` | Planned |
-| 163 | Integration engine | محرك التكامل | build | `engines` | Planned |
-| 164 | AI gateway | بوابة الذكاء الاصطناعي | build | `engines` | Planned |
-| 165 | AI prompts | تعليمات الذكاء الاصطناعي | build | `engines` | Planned |
-| 166 | AI evaluation | تقييم الذكاء الاصطناعي | build | `engines` | Planned |
-| 167 | Offline sync | المزامنة دون إنترنت | wrap | `engines` | Planned |
+| 144 | Workflow engine | محرك سير العمل | build | `engines` | Planned |
+| 145 | Approval engine | محرك الاعتمادات | build | `engines` | Planned |
+| 146 | Status (state machine) engine | محرك الحالات | build | `engines` | Planned |
+| 147 | Rules & scoring engine | محرك القواعد والتقييم | build | `engines` | Planned |
+| 148 | Ticketing & requests engine | محرك التذاكر والطلبات | build | `engines` | Planned |
+| 149 | Field forms & checklists | النماذج الميدانية وقوائم التحقق | build | `engines` | Planned |
+| 150 | Verified evidence capture | التوثيق الموثّق بالموقع والوقت | build | `engines` | Planned |
+| 151 | Timeline engine | الجداول الزمنية | build | `engines` | Planned |
+| 152 | QR engine | رموز QR | build | `engines` | Planned |
+| 153 | Geolocation | الإحداثيات والمواقع | build | `engines` | Planned |
+| 154 | GIS | البيانات الجغرافية | wrap | `engines` | Planned |
+| 155 | Notification engine | محرك الإشعارات | build | `engines` | Planned |
+| 156 | Escalation engine | محرك التصعيد | build | `engines` | Planned |
+| 157 | Integration engine | محرك التكامل | build | `engines` | Planned |
+| 158 | AI gateway | بوابة الذكاء الاصطناعي | build | `engines` | Planned |
+| 159 | AI prompts | تعليمات الذكاء الاصطناعي | build | `engines` | Planned |
+| 160 | AI evaluation | تقييم الذكاء الاصطناعي | build | `engines` | Planned |
+| 161 | Offline sync | المزامنة دون إنترنت | wrap | `engines` | Planned |
 
 ## 11. Development, testing & delivery | التطوير والاختبار والنشر
 
 | # | Centralization | المركزية | Type | Package | Status |
 | ---: | --- | --- | --- | --- | --- |
-| 168 | Project setup | إعداد المشروع | build | `tooling` | Done |
-| 169 | Code standards | معايير الكتابة | config | `tooling` | Done |
-| 170 | Naming convention | قواعد التسمية | config | `tooling` | Done |
-| 171 | Dependencies | إدارة المكتبات | config | `tooling` | Done |
-| 172 | Testing | الاختبارات | wrap | `tooling` | Done |
-| 173 | Test fixtures | بيانات الاختبارات | build | `tooling` | Planned |
-| 174 | Mock data | البيانات الوهمية | build | `tooling` | Planned |
-| 175 | Documentation | التوثيق | config | `tooling` | In progress |
-| 176 | AI coding rules | قواعد وكلاء البرمجة | config | `tooling` | Done |
-| 177 | CI/CD | الاختبار والنشر الآلي | config | `tooling` | In progress |
-| 178 | Deployment | النشر | config | `ops` | Deferred |
-| 179 | Version control | إدارة الإصدارات | config | `tooling` | Done |
-| 180 | Changelog | سجل التحديثات | wrap | `tooling` | Done |
-| 181 | Architecture decisions | سجل القرارات الهندسية | config | `tooling` | Done |
-| 182 | Disaster recovery | التعافي من الكوارث | config | `ops` | Deferred |
-| 183 | Rollback | الرجوع للإصدارات | config | `ops` | Deferred |
-| 184 | Code generation | توليد الأكواد | build | `tooling` | Done |
-| 185 | Developer CLI | أدوات المطور | build | `tooling` | In progress |
+| 162 | Project setup | إعداد المشروع | build | `tooling` | Done |
+| 163 | Code standards | معايير الكتابة | config | `tooling` | Done |
+| 164 | Naming convention | قواعد التسمية | config | `tooling` | Done |
+| 165 | Dependencies | إدارة المكتبات | config | `tooling` | Done |
+| 166 | Testing | الاختبارات | wrap | `tooling` | Done |
+| 167 | Test fixtures | بيانات الاختبارات | build | `tooling` | Planned |
+| 168 | Mock data | البيانات الوهمية | build | `tooling` | Planned |
+| 169 | Documentation | التوثيق | config | `tooling` | In progress |
+| 170 | AI coding rules | قواعد وكلاء البرمجة | config | `tooling` | Done |
+| 171 | CI/CD | الاختبار والنشر الآلي | config | `tooling` | In progress |
+| 172 | Deployment | النشر | config | `ops` | Deferred |
+| 173 | Version control | إدارة الإصدارات | config | `tooling` | Done |
+| 174 | Changelog | سجل التحديثات | wrap | `tooling` | Done |
+| 175 | Architecture decisions | سجل القرارات الهندسية | config | `tooling` | Done |
+| 176 | Disaster recovery | التعافي من الكوارث | config | `ops` | Deferred |
+| 177 | Rollback | الرجوع للإصدارات | config | `ops` | Deferred |
+| 178 | Code generation | توليد الأكواد | build | `tooling` | Done |
+| 179 | Developer CLI | أدوات المطور | build | `tooling` | In progress |
+
+## 12. Mobile apps (Android & iOS) | تطبيقات الجوال
+
+| # | Centralization | المركزية | Type | Package | Status |
+| ---: | --- | --- | --- | --- | --- |
+| 180 | Mobile app shell | هيكل تطبيق الجوال | wrap | `mobile` | Planned |
+| 181 | Native UI components | مكونات الواجهة للجوال | build | `ui-native` | Planned |
+| 182 | Platform adapters (storage, network, crypto) | محولات المنصات | build | `core` | Planned |
+| 183 | Push notifications | الإشعارات الفورية | wrap | `mobile` | Planned |
+| 184 | Deep links & universal links | الروابط العميقة | build | `mobile` | Planned |
+| 185 | Device permissions (camera, location) | أذونات الجهاز | wrap | `mobile` | Planned |
+| 186 | Secure on-device storage | التخزين الآمن على الجهاز | wrap | `mobile` | Planned |
+| 187 | Biometric unlock | الدخول بالبصمة | wrap | `mobile` | Planned |
+| 188 | App versions & forced update | إصدارات التطبيق والتحديث الإجباري | build | `mobile` | Planned |
+| 189 | App store release | النشر في المتاجر | config | `ops` | Deferred |

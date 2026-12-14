@@ -10,6 +10,9 @@ These rules apply to any AI agent (Claude Code, Copilot, Cursor, Codex and other
 
 ## Hard rules
 
+- **markaz knows nothing about the apps that use it.** No product names, product terms or product-specific logic in code, tests, examples or docs (ADR-0008). Examples use neutral domains such as "requests", "tasks" or "orders". If a feature only makes sense for one product, it belongs in that product.
+- **Platform-agnostic by default.** Logic packages run on the web, on the server and in React Native: no DOM, no Node built-ins and no `window`/`document`. Platform-specific code goes behind an adapter in `core`, or in `ui`, `ui-native` and `mobile` (ADR-0009).
+- **API first.** Every capability an app needs is reachable through the versioned API, because mobile apps never talk to the database directly.
 - **Never bypass a centralization.** No hard-coded colors, sizes, z-indexes or durations: use `@markaz/tokens`. No user-facing strings in code: use the localization catalog. No direct database or storage calls outside `@markaz/db` and `@markaz/files`. No ad-hoc error or response shapes: use the ones in `@markaz/core`.
 - **RTL first.** Use logical CSS properties (`margin-inline-start`, `inset-inline-end`, `padding-block`), never `left`/`right` for layout.
 - **Accessible.** Semantic HTML, visible focus, labels on every input, 4.5:1 text contrast, 44px minimum touch targets.

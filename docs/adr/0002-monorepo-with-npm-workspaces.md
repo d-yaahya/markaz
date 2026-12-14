@@ -5,7 +5,7 @@
 
 ## Context
 
-The 185 centralizations fall into about nine areas: tokens, UI, core, database, auth, files, engines, observability and tooling. Apps need different subsets. A simple public site needs tokens and UI, while a back office needs everything. The packages also depend on each other and must change together.
+The centralizations fall into a dozen areas: tokens, web UI, native UI, core, database, auth, files, engines, observability, mobile and tooling. Apps need different subsets. A simple public site needs tokens and UI, while a back office needs everything. The packages also depend on each other and must change together.
 
 ## Decision
 

@@ -5,10 +5,11 @@
 
 ## Context
 
-Most UI kits are built left-to-right and English-first, with RTL and Arabic bolted on later. The result is mirrored icons that shouldn't be, broken number formatting and wrong calendars. markaz's first users are in Saudi Arabia.
+Most UI kits are built left-to-right and English-first, with RTL and Arabic bolted on later. The result is mirrored icons that shouldn't be, broken number formatting and wrong calendars. Many of the apps markaz is built for serve users in Saudi Arabia.
 
 ## Decision
 
+- These are defaults, set in one config object that any app can override. Nothing assumes them.
 - The default locale is `ar-SA` and the default direction is RTL. LTR and other locales are supported and tested, but they are not the starting point.
 - Layout uses logical CSS properties only.
 - Dates support both the Gregorian and Umm al-Qura Hijri calendars through `Intl`.
