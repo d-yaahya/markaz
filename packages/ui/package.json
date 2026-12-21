@@ -21,7 +21,7 @@
   "dependencies": {
     "@markaz/core": "^0.0.0",
     "@markaz/tokens": "^0.0.0",
-    "lucide-react": "^1.91.0"
+    "lucide-react": "^1.94.0"
   },
   "peerDependencies": {
     "react": ">=19",
